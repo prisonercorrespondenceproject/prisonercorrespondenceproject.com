@@ -18,12 +18,9 @@ export default defineConfig({
   },
   trailingSlash: "never",
   redirects: {
-    // "/resource-library": "TODO: add gdrive link"
-    "product-category/newsletters": "/resource-library",
-    "product-category/posters-outreach": "/resource-library",
-    "product/the-word-is-out-20": "/resource-library",
-    "product/the-word-is-out-23": "/resource-library",
-    "product/the-word-is-out-26-music": "/resource-library",
+    "product/the-word-is-out-20": "/newsletters",
+    "product/the-word-is-out-23": "/newsletters",
+    "product/the-word-is-out-26-music": "/newsletters",
 
     // leftover weird urls from wordpress
     "about-3": "/about",
