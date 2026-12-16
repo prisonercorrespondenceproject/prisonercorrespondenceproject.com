@@ -27,6 +27,8 @@ export default defineConfig({
     "about-2": "/donate",
     "donate-2": "/donate",
     "contact-us-2": "/contact-us",
+
+    "expectations-and-guidelines": "/expectations-and-guidelines/1",
   },
   vite: { plugins: [tailwindcss()] },
   devToolbar: { enabled: false },
