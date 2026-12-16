@@ -1,3 +1,8 @@
+/* for context, most of this css is imported from the previous wordpress site.
+ * i tried to trim it down, but it could probably be structured in a better way
+ * or slimmed down further!
+ */
+
 img:is([sizes="auto" i], [sizes^="auto," i]) {
   contain-intrinsic-size: 3000px 1500px;
 }
@@ -1495,6 +1500,7 @@ body > .wrapper {
 .kb-button:hover::before {
   opacity: 1;
 }
+
 @font-face {
   font-family: "Amatic Bold";
   src: url("~/styles/fonts/Amatic-Bold.ttf");

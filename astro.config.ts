@@ -25,6 +25,7 @@ export default defineConfig({
     // leftover weird urls from wordpress
     "about-3": "/about",
     "about-2": "/donate",
+    "donate-2": "/donate",
     "contact-us-2": "/contact-us",
   },
   vite: { plugins: [tailwindcss()] },
