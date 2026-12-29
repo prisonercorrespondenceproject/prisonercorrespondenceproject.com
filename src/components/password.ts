@@ -6,19 +6,12 @@ export function fromBase64(str: string) {
   return Uint8Array.from(atob(str), (c) => c.charCodeAt(0));
 }
 
-export async function deriveKey(
-  password: string,
-  salt: Uint8Array<ArrayBuffer>,
-) {
+export async function deriveKey(password: string, salt: Uint8Array<ArrayBuffer>) {
   const passwordBytes = new TextEncoder().encode(password);
 
-  const keyMaterial = await crypto.subtle.importKey(
-    "raw",
-    passwordBytes,
-    "PBKDF2",
-    false,
-    ["deriveKey"],
-  );
+  const keyMaterial = await crypto.subtle.importKey("raw", passwordBytes, "PBKDF2", false, [
+    "deriveKey",
+  ]);
 
   return crypto.subtle.deriveKey(
     { name: "PBKDF2", salt, iterations: 600_000, hash: "SHA-256" },
@@ -37,11 +30,7 @@ export async function encryptString(str: string, password: string) {
 
   const plaintext = new TextEncoder().encode(str);
 
-  const ciphertext = await crypto.subtle.encrypt(
-    { name: "AES-GCM", iv },
-    key,
-    plaintext,
-  );
+  const ciphertext = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, plaintext);
 
   return [toBase64(salt), toBase64(iv), toBase64(ciphertext)].join(".");
 }

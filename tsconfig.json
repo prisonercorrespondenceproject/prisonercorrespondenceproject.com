@@ -6,6 +6,6 @@
     "erasableSyntaxOnly": true,
     "jsx": "react-jsx",
     "jsxImportSource": "react",
-    "paths": { "~/*": ["./src/*"] },
-  },
+    "paths": { "~/*": ["./src/*"] }
+  }
 }

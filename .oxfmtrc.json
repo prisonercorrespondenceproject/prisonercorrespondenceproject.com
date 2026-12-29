@@ -1,12 +1,16 @@
 {
+  "proseWrap": "never",
   "sortTailwindcss": {
     "stylesheet": "src/styles/global.css",
-    "functions": ["clsx", "cx"],
+    "functions": ["clsx", "cx"]
   },
-  "proseWrap": "never",
   "sortImports": {
     "newlinesBetween": false,
     "customGroups": [
+      {
+        "groupName": "layouts",
+        "elementNamePattern": ["**/layouts/*.astro"]
+      },
       {
         "groupName": "assets",
         "elementNamePattern": [
@@ -17,6 +21,7 @@
     "groups": [
       "builtin",
       "external",
+      "layouts",
       ["internal", "subpath"],
       { "newlinesBetween": true },
       ["parent", "sibling", "index"],
@@ -24,5 +29,5 @@
       "assets",
       "unknown"
     ]
-  },
+  }
 }

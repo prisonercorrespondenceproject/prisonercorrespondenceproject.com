@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import Link from "~/components/Link.astro";
+
 import pcpLogo from "~/images/pcplogo.png";
 
 // TODO: collapse menu on small screens
@@ -29,11 +30,7 @@ import pcpLogo from "~/images/pcplogo.png";
                       aria-label="Prisoner Correspondence Project a solidarity project for gay, lesbian, transsexual, transgender, gendervariant, two-spirit, intersex, bisexual and queer prisoners"
                       rel="home"
                     >
-                      <Image
-                        src={pcpLogo}
-                        priority
-                        alt="Prisoner Correspondence Project"
-                      />
+                      <Image src={pcpLogo} priority alt="Prisoner Correspondence Project" />
                     </Link>
                   </div>
                 </div>
@@ -47,11 +44,7 @@ import pcpLogo from "~/images/pcplogo.png";
                   data-item-id="primary-menu"
                 >
                   <div class="nv-nav-wrap">
-                    <div
-                      role="navigation"
-                      class="nav-menu-primary"
-                      aria-label="Primary Menu"
-                    >
+                    <div role="navigation" class="nav-menu-primary" aria-label="Primary Menu">
                       <ul
                         id="nv-primary-navigation-main"
                         class="primary-menu-ul nav-ul menu-desktop"

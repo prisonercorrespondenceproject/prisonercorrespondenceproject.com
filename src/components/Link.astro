@@ -8,12 +8,7 @@ if (typeof href === "string") {
 
   const hasProtocol = /^[a-z][a-z\d+\-.]*:/i.test(href);
 
-  if (
-    !hasProtocol &&
-    !href.startsWith("//") &&
-    !href.startsWith("#") &&
-    href.startsWith("/")
-  ) {
+  if (!hasProtocol && !href.startsWith("//") && !href.startsWith("#") && href.startsWith("/")) {
     href = `${base}${href}`;
   }
 }

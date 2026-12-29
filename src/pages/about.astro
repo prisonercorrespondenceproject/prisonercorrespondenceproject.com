@@ -30,9 +30,7 @@ import Layout from "~/layouts/Layout.astro";
             data-duration="2.5"
           >
             <div class="kb-count-up-number text-2xl"></div>
-            <div class="text-center text-sm text-balance">
-              Prisons with Members
-            </div>
+            <div class="text-center text-sm text-balance">Prisons with Members</div>
           </div>
 
           <div
@@ -42,9 +40,7 @@ import Layout from "~/layouts/Layout.astro";
             data-duration="2.5"
           >
             <div class="kb-count-up-number text-2xl"></div>
-            <div class="text-center text-sm text-balance">
-              Letters Received per Week
-            </div>
+            <div class="text-center text-sm text-balance">Letters Received per Week</div>
           </div>
 
           <div
@@ -54,72 +50,56 @@ import Layout from "~/layouts/Layout.astro";
             data-duration="2.5"
           >
             <div class="kb-count-up-number text-2xl"></div>
-            <div class="text-center text-sm text-balance">
-              Envelopes Mailed in a Year
-            </div>
+            <div class="text-center text-sm text-balance">Envelopes Mailed in a Year</div>
           </div>
 
           <script>
-            document
-              .querySelectorAll<HTMLDivElement>("[data-start]")
-              .forEach((el) => {
-                const counter = el.querySelector(
-                  ".kb-count-up-number",
-                ) as HTMLDivElement;
-                const start = parseInt(el.dataset.start!);
-                const end = parseInt(el.dataset.end!);
-                const duration = parseInt(el.dataset.duration!) * 1000;
-                const startTime = performance.now();
+            document.querySelectorAll<HTMLDivElement>("[data-start]").forEach((el) => {
+              const counter = el.querySelector(".kb-count-up-number") as HTMLDivElement;
+              const start = parseInt(el.dataset.start!);
+              const end = parseInt(el.dataset.end!);
+              const duration = parseInt(el.dataset.duration!) * 1000;
+              const startTime = performance.now();
 
-                const update = (t: number) => {
-                  const progress = Math.min((t - startTime) / duration, 1);
-                  const eased = 1 - Math.pow(1 - progress, 3);
+              const update = (t: number) => {
+                const progress = Math.min((t - startTime) / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
 
-                  counter.textContent = Math.round(
-                    start + (end - start) * eased,
-                  ).toLocaleString();
+                counter.textContent = Math.round(start + (end - start) * eased).toLocaleString();
 
-                  if (progress < 1) requestAnimationFrame(update);
-                };
+                if (progress < 1) requestAnimationFrame(update);
+              };
 
-                requestAnimationFrame(update);
-              });
+              requestAnimationFrame(update);
+            });
           </script>
         </div>
 
         <div class="mt-6">
-          The Prisoner Correspondence Project started in 2007 in Montreal by
-          taking on a handful of surplus letters from another organization and
-          committing to finding them penpals. Since then it has grown
-          exponentially as word travels inside prisons. The project is run by an
-          all-volunteer group. An outside collective of about 6-10 people
-          answers letters, sends resources inside, and compiles the newsletter.
-          An inside advisory committee of 4-8 people helps choose newsletter
-          themes, reviews new resources to be added, and offers general feedback
-          on the functioning of the project.
+          The Prisoner Correspondence Project started in 2007 in Montreal by taking on a handful of
+          surplus letters from another organization and committing to finding them penpals. Since
+          then it has grown exponentially as word travels inside prisons. The project is run by an
+          all-volunteer group. An outside collective of about 6-10 people answers letters, sends
+          resources inside, and compiles the newsletter. An inside advisory committee of 4-8 people
+          helps choose newsletter themes, reviews new resources to be added, and offers general
+          feedback on the functioning of the project.
           <br />
           <br />
-          One question that we often field is why we focus on LGBT prisoners. On
-          one hand, LGBT prisoners face an intensification of many of the issues
-          faced by all prisoners: exposure to violence and sexual violence,
-          mailroom surveillance and censorship, medical neglect, lack of safer
-          sex information or materials, and a profound isolation from friends,
-          families, chosen families, and other networks of support. For a deeper
-          understanding of the issues faced, check out Black and Pink’s
-          excellent report{" "}
-          <a href="http://www.blackandpink.org/survey/">
-            Coming Out of Concrete Closets
-          </a>
+          One question that we often field is why we focus on LGBT prisoners. On one hand, LGBT
+          prisoners face an intensification of many of the issues faced by all prisoners: exposure
+          to violence and sexual violence, mailroom surveillance and censorship, medical neglect,
+          lack of safer sex information or materials, and a profound isolation from friends,
+          families, chosen families, and other networks of support. For a deeper understanding of
+          the issues faced, check out Black and Pink’s excellent report{" "}
+          <a href="http://www.blackandpink.org/survey/">Coming Out of Concrete Closets</a>
           .<br />
           <br />
-          On the other hand, we view it as an opportunity to draw the wider LGBT
-          community into prison justice organizing. We believe we can build on
-          gay liberation legacies to work in solidarity with a larger prison
-          justice movement. We are guided by a commitment to community support,
-          a deep and historic suspicion of policing and surveillance, the belief
-          that personal relationships are an integral part of consciousness
-          building, and an unyielding dedication to sexual and gender
-          self-determination.
+          On the other hand, we view it as an opportunity to draw the wider LGBT community into
+          prison justice organizing. We believe we can build on gay liberation legacies to work in
+          solidarity with a larger prison justice movement. We are guided by a commitment to
+          community support, a deep and historic suspicion of policing and surveillance, the belief
+          that personal relationships are an integral part of consciousness building, and an
+          unyielding dedication to sexual and gender self-determination.
         </div>
       </div>
 
@@ -146,9 +126,7 @@ import Layout from "~/layouts/Layout.astro";
               <br />
               <br />
               <strong>
-                <a href="http://lgbtbookstoprisoners.org/">
-                  LGBT Books to Prisoners
-                </a>
+                <a href="http://lgbtbookstoprisoners.org/">LGBT Books to Prisoners</a>
               </strong>
               (Madison, USA)
               <br />
@@ -156,9 +134,7 @@ import Layout from "~/layouts/Layout.astro";
               <br />
               <br />
               <strong>
-                <a href="http://noprideinprisons.org.nz/">
-                  No Pride in Prisons
-                </a>
+                <a href="http://noprideinprisons.org.nz/">No Pride in Prisons</a>
               </strong>
               (Auckland, NZ)
               <br />
@@ -177,24 +153,21 @@ import Layout from "~/layouts/Layout.astro";
               </a>
               (Southern California, USA)
               <br />
-              Abolitionist organization bringing together queer and trans people
-              on both sides of prison walls in the fight against hierarchies and
-              State oppression
+              Abolitionist organization bringing together queer and trans people on both sides of
+              prison walls in the fight against hierarchies and State oppression
               <br />
               <br />
               <strong>
                 <a href="https://www.prisonlegalnews.org/">Prison Legal News</a>
               </strong>
-              <br />A monthly publication of American legal cases relevant to
-              jailhouse lawyers
+              <br />A monthly publication of American legal cases relevant to jailhouse lawyers
               <br />
               <br />
               <strong>
                 <a href="http://www.tgijp.org/">TGIJP</a>
               </strong>
               (San Francisco, USA)
-              <br />A group by and for (formerly) incarcerated trans women of
-              colour
+              <br />A group by and for (formerly) incarcerated trans women of colour
               <br />
               <br />
               <strong>

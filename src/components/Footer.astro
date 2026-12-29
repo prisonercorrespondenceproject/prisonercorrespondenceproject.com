@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+
 import pcpLogo from "~/images/pcplogo.png";
 
 // note important! classes below to undo globals, and --container var for max-w
@@ -11,10 +12,7 @@ import pcpLogo from "~/images/pcplogo.png";
       <Image src={pcpLogo} alt="Prisoner Correspondence Project" />
       <div class="flex flex-col items-center lg:items-start">
         <div class="flex gap-1">
-          <a
-            href="mailto:info@prisonercorrespondenceproject.com"
-            class="text-white! underline!"
-          >
+          <a href="mailto:info@prisonercorrespondenceproject.com" class="text-white! underline!">
             info@prisonercorrespondenceproject.com
           </a>
         </div>
