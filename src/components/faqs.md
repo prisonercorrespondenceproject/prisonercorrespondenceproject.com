@@ -35,10 +35,9 @@ It’s alright if you don’t have much in common at first. You could learn a lo
 
 Starting a new penpal relationship is always awkward at first. We strongly encourage you to push through the awkwardness and exchange letters for a few months before deciding that it’s not a good match. Consider how in your everyday life you may also have relationships with people who have different opinions, interests, and life experiences and how you navigate those relationships. You may want to reflect on why you don’t think you’re a good match, and if there's a way you could bridge the gap. You are welcome to reach out to us for support navigating the relationship.
 
-That being said, if it really isn’t working out, we would prefer that you get rematched rather than dropping out of the project altogether. In that case, let us know, and we will work to re-match both you and the inside penpal. Whenever possible,we ask that you write a letter to your penpal, explaining that you’re planning to stop corresponding, but that you wish them all the best. The more notice you can give us of your intentions to stop corresponding, the better. That way we can start working right away to find both of you a new match. 
+That being said, if it really isn’t working out, we would prefer that you get rematched rather than dropping out of the project altogether. In that case, let us know, and we will work to re-match both you and the inside penpal. Whenever possible,we ask that you write a letter to your penpal, explaining that you’re planning to stop corresponding, but that you wish them all the best. The more notice you can give us of your intentions to stop corresponding, the better. That way we can start working right away to find both of you a new match.
 
-**It is incredibly important that you let us know if you stop writing. This way, we can re-list your penpal. Once matched, they’re removed from our waitlist and cannot get another penpal.** 
-
+**It is incredibly important that you let us know if you stop writing. This way, we can re-list your penpal. Once matched, they’re removed from our waitlist and cannot get another penpal.**
 
 </details>
 
@@ -50,13 +49,13 @@ No, we do not screen our inside penpals. We have chosen not to do this for a num
 
 <details> <summary>Is it appropriate to ask why they are in prison?</summary>
 
-This is a question we choose not to ask our penpals, and we encourage our outside penpals to wait until this information is volunteered. For many members inside, there can be personal experiences of trauma associated with their reason for being incarcerated. In our experience, this is often information that has been volunteered within the first couple of letters after greater trust has been established. It is important to remember that just like you will likely not share intimate details in your first letter, it’s not fair to expect your penpal to either.  Fundamentally, no matter what the reason, it is your penpal’s decision whether they choose to disclose this information.
+This is a question we choose not to ask our penpals, and we encourage our outside penpals to wait until this information is volunteered. For many members inside, there can be personal experiences of trauma associated with their reason for being incarcerated. In our experience, this is often information that has been volunteered within the first couple of letters after greater trust has been established. It is important to remember that just like you will likely not share intimate details in your first letter, it’s not fair to expect your penpal to either. Fundamentally, no matter what the reason, it is your penpal’s decision whether they choose to disclose this information.
 
 </details>
 
 <details> <summary>I don't identify as LGBTQ+, can I still participate?</summary>
 
-One of the things that we hear most often from our inside penpals is how hard it is to find other queer and trans people to relate to. In response, the project has been presented to inside members as connecting them with similar communities outside of prison, even though we recognize that these communities outside are not exclusively made up of people identifying as LGBTQ+. Often, sexual identities can be complicated and shifting. Any outside penpal who believes they can “provide a space for communication free of homophobia and transphobia is welcome to participate. We ask, as we do all of our penpals, that you take the time to familiarize yourself with any of the issues affecting LGBTQ+ prisoners that you may not be knowledgeable about - our Resource Library can be a good place to start. Don’t be afraid to ask us about anything that comes up in your correspondence that you do not understand. 
+One of the things that we hear most often from our inside penpals is how hard it is to find other queer and trans people to relate to. In response, the project has been presented to inside members as connecting them with similar communities outside of prison, even though we recognize that these communities outside are not exclusively made up of people identifying as LGBTQ+. Often, sexual identities can be complicated and shifting. Any outside penpal who believes they can “provide a space for communication free of homophobia and transphobia is welcome to participate. We ask, as we do all of our penpals, that you take the time to familiarize yourself with any of the issues affecting LGBTQ+ prisoners that you may not be knowledgeable about - our Resource Library can be a good place to start. Don’t be afraid to ask us about anything that comes up in your correspondence that you do not understand.
 
 You can always share with your penpal in your first letter that you do not identify as LGBTQ are participating as an ally, and give them the option to be put back on the list if they would prefer to wait to be matched with an LGBTQ+ penpal.
 
@@ -72,7 +71,7 @@ Many of our outside penpals identify differently than the person they’re corre
 
 <details> <summary>I don't live in the US or Canada. Can I still participate?</summary>
 
-If there is an existing penpal program for queer/trans prisoners in your area, we encourage you to reach out to them first to find a penpal. Some programs outside the US and Canada include Bent Bars in the UK and Prisoner Correspondence Network Aotearoa in Aotearoa (New Zealand). If our project still feels like the best option for you, you are welcome to participate, with a few considerations. Postage is more expensive internationally, and letters can take longer to reach their destination. For many of our members who have been waiting a long time for a penpal, these hurdles may be worth it for a new connection. To mitigate the cost of postage, you can offer to contribute funds. You often cannot send postage stamps directly to a prison, so ask your penpal about the best way to contribute financially. To mitigate the distance, one option is to correspond using a digital prison "email" platform like Securus, GettingOut, or Corrlinks - or even talk on the phone! If you're looking for a penpal who has access to their platforms, you can search these terms in their bios. 
+If there is an existing penpal program for queer/trans prisoners in your area, we encourage you to reach out to them first to find a penpal. Some programs outside the US and Canada include Bent Bars in the UK and Prisoner Correspondence Network Aotearoa in Aotearoa (New Zealand). If our project still feels like the best option for you, you are welcome to participate, with a few considerations. Postage is more expensive internationally, and letters can take longer to reach their destination. For many of our members who have been waiting a long time for a penpal, these hurdles may be worth it for a new connection. To mitigate the cost of postage, you can offer to contribute funds. You often cannot send postage stamps directly to a prison, so ask your penpal about the best way to contribute financially. To mitigate the distance, one option is to correspond using a digital prison "email" platform like Securus, GettingOut, or Corrlinks - or even talk on the phone! If you're looking for a penpal who has access to their platforms, you can search these terms in their bios.
 
 Finally, you can ask your penpal in your first letter if they're okay corresponding internationally or if they'd rather wait for a local penpal. If they say they'd rather wait or they don't respond, let us know - sometimes no response is a response. But we encourage you to try again if this happens, as we have many penpals happily corresponding internationally!
 
@@ -100,7 +99,7 @@ We try to root our work as a collective in an abolitionist outlook. Abolition, t
 
 <details> <summary>How long should I expect to wait before hearing back?</summary>
 
-We generally advise waiting about six to eight weeks before trying to write again. One reason is because prisoners who don’t have any money on their prison account are only allowed to send a certain number of free letters per month. If they weren’t expecting your first letter, they may have already used up their quota for the month and need to wait until they are able to send mail again. Additionally, just like the first letter was the hardest one that you will write, they may be debating and rewriting what to put in their first letter. Recently, prisons have been adopting Central Mailing Facilities. This adds a good deal of time for letter exchange, as the letters are scanned at a different location and either uploaded to a prisoner’s tablet or given as photocopies. If you are worried that they may have been transferred or released, you can always email the Prisoner Correspondence Project and we can try to look into it for you. 
+We generally advise waiting about six to eight weeks before trying to write again. One reason is because prisoners who don’t have any money on their prison account are only allowed to send a certain number of free letters per month. If they weren’t expecting your first letter, they may have already used up their quota for the month and need to wait until they are able to send mail again. Additionally, just like the first letter was the hardest one that you will write, they may be debating and rewriting what to put in their first letter. Recently, prisons have been adopting Central Mailing Facilities. This adds a good deal of time for letter exchange, as the letters are scanned at a different location and either uploaded to a prisoner’s tablet or given as photocopies. If you are worried that they may have been transferred or released, you can always email the Prisoner Correspondence Project and we can try to look into it for you.
 
 **If you still haven’t heard back after six to eight weeks** we recommend first letting us know so we can check if their address has changed, then sending a short letter just to check and see if they got the previous one. It can be that sometimes people lose return addresses, or the letter is lost in the mail, or they don't have money for postage etc. If you still don't hear back within four to six weeks of the second letter, please contact the Prisoner Correspondence Project so we can look into matching you with someone else, and contact your penpal to see if they still want to be a part of the program.
 
@@ -110,16 +109,15 @@ We generally advise waiting about six to eight weeks before trying to write agai
 
 <details> <summary>My penpal is facing danger or violence at the prison where they are incarcerated.</summary>
 
-This issue comes up more often than any of us would like. Sometimes, the scope of what we can accomplish is limited and disheartening. **Know that regularly writing letters is one of the most important things you can do. It shows the prison administration and other prisoners that someone outside is paying attention to what happens to your penpal.** In some cases, it may be useful to try to intervene on the prisoner’s behalf: 
+This issue comes up more often than any of us would like. Sometimes, the scope of what we can accomplish is limited and disheartening. **Know that regularly writing letters is one of the most important things you can do. It shows the prison administration and other prisoners that someone outside is paying attention to what happens to your penpal.** In some cases, it may be useful to try to intervene on the prisoner’s behalf:
 
-a) Ask your penpal what support would be useful for them. It is important that you do not disclose information about their situation without their explicit permission. These cases can often lead to retaliatory punishment, so it is important for your penpal to be in control of the actions taken. 
+a) Ask your penpal what support would be useful for them. It is important that you do not disclose information about their situation without their explicit permission. These cases can often lead to retaliatory punishment, so it is important for your penpal to be in control of the actions taken.
 
-b) Your penpal may ask you to contact the warden, ombudsperson, or legislator. Always send a letter in conjunction with a phone call. Always keep copies of the letters and records of the phone calls. 
+b) Your penpal may ask you to contact the warden, ombudsperson, or legislator. Always send a letter in conjunction with a phone call. Always keep copies of the letters and records of the phone calls.
 
-c) It may be useful to reach out to other prisoner advocacy or civil liberty groups active in the area. Get in touch with us if you want some help figuring out what those may be. 
+c) It may be useful to reach out to other prisoner advocacy or civil liberty groups active in the area. Get in touch with us if you want some help figuring out what those may be.
 
 Don’t feel like you have to handle this situation on your own, we’re here for you, reach out to us by email or ask for support in the Discord channel.
-
 
 </details>
 
@@ -128,7 +126,6 @@ Don’t feel like you have to handle this situation on your own, we’re here fo
 It’s important to note that being out in this context can mean any number of things; your penpal might be out to their cellmate but no one else, to other prisoners but not the administration, or to the administration but not other prisoners. Always keep this in mind when corresponding. For example, don’t mark the envelope in a way which might out your penpal to a mailroom worker or their cellmate. Similarly, don’t send resources from an organization with a return address that might out them. **Keep in mind that, in the case of transgender and transsexual prisoners, using their chosen or “non-legal” name on the envelope risks outing them to both prison staff and other prisoners and also may result in the letter being returned.** The best way to figure this out is to ask your penpal, even if you have to do it in coded ways at first (“people like us,” “my lifestyle”), In our experience, it is generally OK to disclose your own LGBTQ+ identity or volunteer your own experience, as long as you aren’t presuming your penpal’s. Also keep in mind that incoming mail tends to be screened and censored with more frequency than outgoing mail, and that your penpal’s level of outness may change when/if they move prisons.
 
 Ex: Do you have another name/nickname you go by? Are there any topics you aren't comfortable talking about, so that I can know to avoid them?
-
 
 </details>
 
@@ -140,10 +137,9 @@ HIV+ prisoners face discrimination, harassment, violence, and medical neglect fr
 
 <details> <summary>Can I send my penpal porn/smut/erotica? </summary>
 
-It’s important to keep in mind that any materials of a sexual nature sent to LGBTQ+ prisoners may face extra scrutiny. Before sending in porn/erotica or any materials with overtly LGBTQ+ sexual content (or LGBTQ+ content in general – please see My penpal isn’t out as LGBTQ+, and I don’t know how much to say in letters to them.), make sure to check with your penpal. **Only send your penpal porn if they explicitly ask for it.** Be aware of any representation that might make your penpal vulnerable–for instance, any material that could violate prison policy. We recommend checking the prison mailroom policy, but even something that seems acceptable in your reading of the prison mailroom policy could still be denied and bring repercussions for your penpal. Be particularly cognizant of anything that could be interpreted as referring to minors. Fundamentally, it’s your penpal’s choice to receive these materials. They will make their own choices about the level of risk they’re prepared to assume. 
+It’s important to keep in mind that any materials of a sexual nature sent to LGBTQ+ prisoners may face extra scrutiny. Before sending in porn/erotica or any materials with overtly LGBTQ+ sexual content (or LGBTQ+ content in general – please see My penpal isn’t out as LGBTQ+, and I don’t know how much to say in letters to them.), make sure to check with your penpal. **Only send your penpal porn if they explicitly ask for it.** Be aware of any representation that might make your penpal vulnerable–for instance, any material that could violate prison policy. We recommend checking the prison mailroom policy, but even something that seems acceptable in your reading of the prison mailroom policy could still be denied and bring repercussions for your penpal. Be particularly cognizant of anything that could be interpreted as referring to minors. Fundamentally, it’s your penpal’s choice to receive these materials. They will make their own choices about the level of risk they’re prepared to assume.
 
 If you are uncomfortable with receiving requests for or sending your penpal porn, you can send them our resource library available on our website and encourage them to write to us at our office and we will send them their request of our available smut.
-
 
 </details>
 
@@ -166,7 +162,9 @@ Firstly you should ask your parole officer/social worker if you are able to be a
 The initial project description sent to all inside penpals states the intention of the project as creating not romantic or sexual relationships, but rather networks of friendship, support and solidarity. We advise people to set their boundaries early in correspondence. It helps to prevent unwanted undertones from arising. If they do anyway, you can gently remind your penpal of the limits and intentions you expressed at the beginning of your correspondence. Outlined below are a few things to keep in mind:
 
 a) There’s a good chance that your penpal has limited access to representations of queer, gay, or trans experiences. Being interested in your romantic life, even early on in your correspondence, aren’t necessarily an indication of romantic interest.
+
 b) Setting your boundaries can maybe feel awkward or presumptuous, especially early on. One approach is to frame these boundaries in positive rather than negative terms. For instance, instead of simply saying, “I’m not looking for a romantic relationship,” follow with “the reasons I’m excited for this correspondence” or “the areas I’d be excited for us to talk about…”
+
 c) At the same time, consider not relying solely on coded ways of implying your boundaries. Mentioning partners, talking about how much you love single life, or giving your scathing opinion of long-distance relationships can support and personalize that initial potentially-awkward conversation about boundaries. But on their own, these suggestions can hinder honest correspondence and leave you without something tangible to refer to in the future, if you ever need to have a frank conversation about romantic boundaries.
 
 Think about how you would negotiate this relationship if the person wasn't in prison – if you were uncomfortable with romantic undertone in a friendship..
@@ -186,6 +184,7 @@ In part because the project is aimed specifically at LGBTTQ prisoners, and in pa
 This issue comes up a lot and, while we can’t ultimately decide for you, here are some points to take into consideration:
 
 a) Don’t send in dozens of unsolicited pictures. Wait for your penpal to request one, or ask them before sending one. You never know if you could inadvertently out your penpal. Follow mailroom restrictions on the material, number, and content of photos.
+
 b) Prisoners are under surveillance all the time. In many states it’s possible to get a picture of any inmate in the system, either online or by contacting prison officials. Sending a picture can be a small gesture toward minimizing the power differences created by this surveillance. It can be a way of establishing trust and familiarity. Your penpal’s interest in knowing what you look like shouldn’t necessarily be read as an indication of romantic or sexual interest.
 
 </details>
@@ -235,14 +234,22 @@ If your penpal is released and you want to stay in touch, great! The re-entry pr
 There are a number of reasons why your letters might not be getting through. “NH” stands for “not here”, indicating that your penpal was either transferred to another institution or released. Try calling the prison to see if they can tell you where your penpal was transferred or if they were released. (This is also something you can ask us to do, though our workload means that it might take us awhile to get to this task). If your penpal is held in an American prison, you can use the online inmate locator for state or federal prisoners to see if they have been transferred. If the envelope is marked “PO”, this means “parole office” and indicates that your penpal was released, and is now on parole. If you want to get in touch with them, you can try contacting the parole office to which they are assigned (this is sometimes marked on the envelope, or you can call the prison to ask). If the envelope is marked “RTS” this simply means “return to sender” and could indicate any number of reasons that the letter didn’t get through. If the envelope is marked “Refused,” this means that the contents of the letter somehow violated the mailroom policy. There is usually a letter inside explaining why your correspondence was rejected
 
 Here are some tips to ensure that your letters get through as frequently and quickly as possible:
+
 a) Double check that you correctly wrote the address and any number (like a prisoner ID number, bed number, or unit and cell number) assigned to your penpal. You can always ask us to verify this information with our database.
+
 b) Check the specific mailroom policies that exist at that prison. They are usually available on individual prison websites, or on the Correctional Services Canada site.
+
 c) Use a plain envelope, without any stickers or images on it.
-d) Make sure that your full name and return address is marked on the envelope (feel free to use a chosen name or pseudonym, and an address different from your home address. See I don’t want to disclose my home address above.)
+
+d) Make sure that your full name and return address is marked on the envelope (feel free to use a chosen name or pseudonym, and an address different from your home address. See _I don’t want to disclose my home address_ above.)
+
 e) If you are sending any printed resources, sexually explicit materials, etc, include them in a separate envelope from your letter. If those get refused, at least your letter will get through.
+
 f) When sending resources and sexually explicit materials, it’s best to check in with your penpal to ensure that they are able to received them. Do not send unsolicited resources or materials (see I’ve been trying to send porn / erotic materials above for more information).
+
 g) If you find out that your penpal’s address has changed, let us know so we can maintain contact with your penpal ourselves and continue sending resources, our newsletter, etc.
-i) If your letter is rejected, appeal to the prison administration only on your penpal’s request, since this could have consequences for them. Don’t hesitate to ask us to intervene if your attempts fall through or if you can’t follow up yourself.
+
+h) If your letter is rejected, appeal to the prison administration only on your penpal’s request, since this could have consequences for them. Don’t hesitate to ask us to intervene if your attempts fall through or if you can’t follow up yourself.
 
 If your letters are still not getting through, you can call the prison mailroom to verify the reason (or ask us to call them). For instance, if your penpal is in solitary confinement or segregation, you might have to wait until their release back into the general population. If you get overwhelmed at any stage of this process, get in touch with us.
 
@@ -289,10 +296,15 @@ Generally speaking, no. Packages from family and friends are not allowed into mo
 <details> <summary>The smut that I’m sending keeps getting rejected. Why?</summary>
 
 This is probably our biggest problem with returned mail. The first step is to read the prison’s mailroom policy and ask your penpal how the policy is applied. Every prison system has a slightly different policy on what is permissible, and even then it depends on who is working in the mailroom on the day that your envelope arrives. What gets refused on one day may get through on another. Here are a few strategies:
+
 a) send items in separate envelopes so that some could get through even if others are rejected. There’s nothing more frustrating than receiving a rejected package of ten items and having to guess which was the offending piece.
+
 b) Include innocuous papers with your package. Case law works particularly well. Mailroom workers often just flip through a stack of papers to check for contraband, and sometimes miss otherwise “questionable” material.
+
 c) While every prison system is different, there are some general rules: Smutty stories get in more often than pictures. Nudity rarely gets in and penetration never does.
+
 d) Use a sharpie to black out genital areas on any nude pictures. Contoured properly, the pictures can still serve their purpose.
+
 e) Be particularly wary of anything that can be interpreted as involving minors. Make sure that stories have ages explicitly stated, if it is unclear.
 
 </details>
