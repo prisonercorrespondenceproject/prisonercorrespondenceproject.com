@@ -327,9 +327,8 @@ body .is-layout-flex {
   color: var(--nv-site-bg);
   background: var(--nv-dark-bg);
   font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu,
-    Cantarell, "Helvetica Neue", sans-serif, "Apple Color Emoji",
-    "Segoe UI Emoji", "Segoe UI Symbol";
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell,
+    "Helvetica Neue", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   font-weight: 400;
   border-top-left-radius: 5px;
   border-top-right-radius: 5px;
@@ -410,9 +409,8 @@ body .is-layout-flex {
   color: var(--nv-site-bg);
   background: var(--nv-dark-bg);
   font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu,
-    Cantarell, "Helvetica Neue", sans-serif, "Apple Color Emoji",
-    "Segoe UI Emoji", "Segoe UI Symbol";
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell,
+    "Helvetica Neue", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   font-weight: 400;
   border-top-left-radius: 5px;
   border-top-right-radius: 5px;
@@ -497,9 +495,8 @@ body .is-layout-flex {
   color: var(--nv-site-bg);
   background: var(--nv-c-2);
   font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu,
-    Cantarell, "Helvetica Neue", sans-serif, "Apple Color Emoji",
-    "Segoe UI Emoji", "Segoe UI Symbol";
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell,
+    "Helvetica Neue", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   font-weight: 400;
   border-top-left-radius: 5px;
   border-top-right-radius: 5px;
@@ -584,9 +581,8 @@ body .is-layout-flex {
   color: var(--nv-site-bg);
   background: var(--nv-c-1);
   font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu,
-    Cantarell, "Helvetica Neue", sans-serif, "Apple Color Emoji",
-    "Segoe UI Emoji", "Segoe UI Symbol";
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell,
+    "Helvetica Neue", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   font-weight: 400;
   border-top-left-radius: 5px;
   border-top-right-radius: 5px;
@@ -671,9 +667,8 @@ body .is-layout-flex {
   color: var(--nv-site-bg);
   background: var(--nv-primary-accent);
   font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu,
-    Cantarell, "Helvetica Neue", sans-serif, "Apple Color Emoji",
-    "Segoe UI Emoji", "Segoe UI Symbol";
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell,
+    "Helvetica Neue", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   font-weight: 400;
   border-top-left-radius: 5px;
   border-top-right-radius: 5px;
@@ -863,111 +858,11 @@ body .is-layout-flex {
   max-width: 100%;
   vertical-align: bottom;
 }
-.wp-lightbox-container button:not(:hover):not(:active):not(.has-background) {
-  background-color: #5a5a5a40;
-  border: none;
-}
-.wp-lightbox-overlay
-  .close-button:not(:hover):not(:active):not(.has-background) {
-  background: none;
-  border: none;
-}
-@keyframes show-content-image {
-  0% {
-    visibility: hidden;
-  }
-  99% {
-    visibility: hidden;
-  }
-  to {
-    visibility: visible;
-  }
-}
-@keyframes turn-on-visibility {
-  0% {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-@keyframes turn-off-visibility {
-  0% {
-    opacity: 1;
-    visibility: visible;
-  }
-  99% {
-    opacity: 0;
-    visibility: visible;
-  }
-  to {
-    opacity: 0;
-    visibility: hidden;
-  }
-}
-@keyframes lightbox-zoom-in {
-  0% {
-    transform: translate(
-        calc(
-          (-100vw + var(--wp--lightbox-scrollbar-width)) / 2 +
-            var(--wp--lightbox-initial-left-position)
-        ),
-        calc(-50vh + var(--wp--lightbox-initial-top-position))
-      )
-      scale(var(--wp--lightbox-scale));
-  }
-  to {
-    transform: translate(-50%, -50%) scale(1);
-  }
-}
-@keyframes lightbox-zoom-out {
-  0% {
-    transform: translate(-50%, -50%) scale(1);
-    visibility: visible;
-  }
-  99% {
-    visibility: visible;
-  }
-  to {
-    transform: translate(
-        calc(
-          (-100vw + var(--wp--lightbox-scrollbar-width)) / 2 +
-            var(--wp--lightbox-initial-left-position)
-        ),
-        calc(-50vh + var(--wp--lightbox-initial-top-position))
-      )
-      scale(var(--wp--lightbox-scale));
-    visibility: hidden;
-  }
-}
 ul {
   box-sizing: border-box;
   padding-left: var(--listpad, 0);
   list-style: none;
   list-style: var(--liststyle, none);
-}
-@keyframes overlay-menu__fade-in-animation {
-  0% {
-    opacity: 0;
-    transform: translateY(0.5em);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-.has-drop-cap:not(:focus):first-letter {
-  float: left;
-  font-size: 8.4em;
-  font-style: normal;
-  font-weight: 100;
-  line-height: 0.68;
-  margin: 0.05em 0.1em 0 0;
-  text-transform: uppercase;
-}
-body.rtl .has-drop-cap:not(:focus):first-letter {
-  float: none;
-  margin-left: 0.1em;
 }
 .wp-block-spacer {
   clear: both;
@@ -1459,8 +1354,7 @@ body > .wrapper {
   align-items: center;
   justify-content: center;
 }
-.wp-block-kadence-advancedbtn
-  .kb-button:not(.specificity):not(.extra-specificity) {
+.wp-block-kadence-advancedbtn .kb-button:not(.specificity):not(.extra-specificity) {
   text-decoration: none;
 }
 .kb-button:not(.kb-btn-global-inherit) {
