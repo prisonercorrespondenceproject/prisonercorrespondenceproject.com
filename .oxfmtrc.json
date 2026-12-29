@@ -1,0 +1,28 @@
+{
+  "sortTailwindcss": {
+    "stylesheet": "src/styles/global.css",
+    "functions": ["clsx", "cx"],
+  },
+  "proseWrap": "never",
+  "sortImports": {
+    "newlinesBetween": false,
+    "customGroups": [
+      {
+        "groupName": "assets",
+        "elementNamePattern": [
+          "**/*.{json,txt,svg,png,jpg,jpeg,gif,webp,avif,ico,mp3,wav,ogg,mp4,webm,woff,woff2,ttf,otf,wasm}"
+        ]
+      }
+    ],
+    "groups": [
+      "builtin",
+      "external",
+      ["internal", "subpath"],
+      { "newlinesBetween": true },
+      ["parent", "sibling", "index"],
+      { "newlinesBetween": true },
+      "assets",
+      "unknown"
+    ]
+  },
+}
