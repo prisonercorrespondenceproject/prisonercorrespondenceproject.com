@@ -1,0 +1,6 @@
+{
+  // temporary! merge into `tsconfig.json` once Oxlint supports content mappers.
+  // see https://github.com/oxc-project/oxc/issues/30721
+  "extends": "./tsconfig.json",
+  "contentMappers": [{ "package": "@astrojs/ts-content-mapper", "extensions": [".astro"] }]
+}
