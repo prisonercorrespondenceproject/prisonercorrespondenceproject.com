@@ -19,7 +19,7 @@ In your initial letter, it’s also important to include some basic questions re
 
 <details> <summary>We don't have anything in common. What do I do?</summary>
 
-It’s alright if you don’t have much in common at first. You could learn a lot from someone whose life is very different from your own, and you might even end up discovering commonalities that weren’t apparent in the beginning. Try talking about your own life and things that you like―your pen pal will probably want to learn more about what you’ve been up to. Ask your penpal questions about the things they’ve expressed interest in, even if you don’t know much about them yourself. As in other social settings, it could take a while before you get to know your penpal, but the relationships you form can be really rewarding in the long run. If you’re really struggling to find common ground, here are a few strategies we’ve found useful:
+It’s alright if you don’t have much in common at first. You could learn a lot from someone whose life is very different from your own, and you might even end up discovering commonalities that weren’t apparent in the beginning. Try talking about your own life and things that you like―your penpal will probably want to learn more about what you’ve been up to. Ask your penpal questions about the things they’ve expressed interest in, even if you don’t know much about them yourself. As in other social settings, it could take a while before you get to know your penpal, but the relationships you form can be really rewarding in the long run. If you’re really struggling to find common ground, here are a few strategies we’ve found useful:
 
 - Read the same books and use your correspondence as a long-distance book club.
 
