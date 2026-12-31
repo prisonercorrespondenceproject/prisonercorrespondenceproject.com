@@ -1,10 +1,11 @@
 ---
-import GuidelinesLayout from "~/layouts/GuidelinesLayout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
+import ButtonLink from "~/components/ButtonLink.astro";
 import Link from "~/components/Link.astro";
 import Prose from "~/components/Prose.astro";
 ---
 
-<GuidelinesLayout next={{ href: "/expectations-and-guidelines/2", label: "Next: Outness" }}>
+<PageLayout title="Expectations and Guidelines">
   <div class="grid gap-8 md:grid-cols-2">
     <Prose>
       <h2 class="text-center">Getting Involved</h2>
@@ -43,4 +44,5 @@ import Prose from "~/components/Prose.astro";
       </p>
     </Prose>
   </div>
-</GuidelinesLayout>
+  <ButtonLink href="/expectations-and-guidelines/2">Next: Outness</ButtonLink>
+</PageLayout>

@@ -27,9 +27,7 @@ const letters = {
   </Prose>
   <div class="flex flex-col gap-2">
     {Object.entries(letters).map(([name, url]) => (
-      <ButtonLink href={url} color="slate">
-        {name}
-      </ButtonLink>
+      <ButtonLink href={url}>{name}</ButtonLink>
     ))}
   </div>
 </PageLayout>

@@ -1,9 +1,10 @@
 ---
-import GuidelinesLayout from "~/layouts/GuidelinesLayout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
+import ButtonLink from "~/components/ButtonLink.astro";
 import Prose from "~/components/Prose.astro";
 ---
 
-<GuidelinesLayout next={{ href: "/expectations-and-guidelines/7", label: "Next: Final Thoughts" }}>
+<PageLayout title="Expectations and Guidelines">
   <Prose>
     <h2 class="text-center">Confronting Expectations / Choosing a Penpal</h2>
 
@@ -39,4 +40,5 @@ import Prose from "~/components/Prose.astro";
       just ask that you keep some of these dynamics in mind.
     </p>
   </Prose>
-</GuidelinesLayout>
+  <ButtonLink href="/expectations-and-guidelines/7">Next: Final Thoughts</ButtonLink>
+</PageLayout>

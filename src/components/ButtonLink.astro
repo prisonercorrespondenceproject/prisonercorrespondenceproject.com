@@ -11,12 +11,12 @@ const COLORS = {
 
 type Props = {
   href: string;
-  color: keyof typeof COLORS;
+  color?: keyof typeof COLORS;
   target?: "_blank";
   class?: string;
 };
 
-const { href, color, target, class: cls } = Astro.props;
+const { href, color = "slate", target, class: cls } = Astro.props;
 ---
 
 <Link
