@@ -1,68 +1,71 @@
 ---
 import { Picture } from "astro:assets";
-import Layout from "~/layouts/Layout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
+import Link from "~/components/Link.astro";
+import Prose from "~/components/Prose.astro";
 
 import wb from "~/images/Writers-Block-IG-Square-1024x1024.png";
 ---
 
-<Layout>
-  <h1>Writer’s Block</h1>
-  <Picture src={wb} layout="constrained" width={600} alt="Writer's Block" />
+<PageLayout title="Writer’s Block">
+  <Prose>
+    <Picture src={wb} layout="constrained" width={600} class="mx-auto" alt="Writer's Block" />
 
-  <p>
-    <strong>WRITER’S BLOCK</strong> is our monthly penpal co-working session, where penpals get
-    together to write/type their letters, meet other penpals, support each other, and add
-    letter-writing to our calendars so it doesn’t fall to the wayside.
-  </p>
+    <p>
+      <strong>WRITER’S BLOCK</strong> is our monthly penpal co-working session, where penpals get
+      together to write/type their letters, meet other penpals, support each other, and add
+      letter-writing to our calendars so it doesn’t fall to the wayside.
+    </p>
 
-  <p>
-    We’ve often heard from outside penpals that they struggle to find time to sit down and write
-    letters. These sessions were created specifically to address that need! A member of the PCP
-    Collective is always there to facilitate, and will be happy to answer questions about
-    penpal-ing.
-  </p>
+    <p>
+      We’ve often heard from outside penpals that they struggle to find time to sit down and write
+      letters. These sessions were created specifically to address that need! A member of the PCP
+      Collective is always there to facilitate, and will be happy to answer questions about
+      penpal-ing.
+    </p>
 
-  <p>
-    You have to register in advance for Writer’s Block using the link below. We will send you a
-    reminder email before the session, and let you know when next sessions are planned.
-  </p>
+    <p>
+      You have to register in advance for Writer’s Block using the link below. We will send you a
+      reminder email before the session, and let you know when next sessions are planned.
+    </p>
 
-  <p>We meet on the fourth Wednesday of every month, from 5-6pm PT / 8-9pm ET</p>
+    <p>We meet on the fourth Wednesday of every month, from 5-6pm PT / 8-9pm ET</p>
 
-  <h2>Join us for Writer’s Block 2026:</h2>
+    <h2>Join us for Writer’s Block 2026:</h2>
 
-  <p>
-    All Writer’s Block sessions use the same Zoom link!{" "}
-    <a href="https://concordia-ca.zoom.us/meeting/register/I9foQBcmRIqO5jfIivs8oQ">
-      <strong>Register here.</strong>
-    </a>
-  </p>
+    <p>
+      All Writer’s Block sessions use the same Zoom link!{" "}
+      <Link href="https://concordia-ca.zoom.us/meeting/register/I9foQBcmRIqO5jfIivs8oQ">
+        <strong>Register here.</strong>
+      </Link>
+    </p>
 
-  <p>
-    <strong>Upcoming dates:</strong>
-  </p>
+    <p>
+      <strong>Upcoming dates:</strong>
+    </p>
 
-  <p>December 16, 2026 5-6pm PT / 8-9pm ET</p>
+    <p>December 16, 2026 5-6pm PT / 8-9pm ET</p>
 
-  <p>January 27, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>January 27, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>February 24, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>February 24, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>March 24, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>March 24, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>April 28, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>April 28, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>May 26, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>May 26, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>June 23, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>June 23, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>July 28, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>July 28, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>August 28, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>August 28, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>September 22, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>September 22, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>October 27, 2027 5-6pm PT / 8-9pm ET</p>
+    <p>October 27, 2027 5-6pm PT / 8-9pm ET</p>
 
-  <p>November 24, 2027 5-6pm PT / 8-9pm ET</p>
-</Layout>
+    <p>November 24, 2027 5-6pm PT / 8-9pm ET</p>
+  </Prose>
+</PageLayout>

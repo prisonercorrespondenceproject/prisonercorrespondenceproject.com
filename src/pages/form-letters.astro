@@ -1,6 +1,7 @@
 ---
-import Layout from "~/layouts/Layout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
 import ButtonLink from "~/components/ButtonLink.astro";
+import Prose from "~/components/Prose.astro";
 
 const letters = {
   "Form Letter": "/docs/Form-Letter.pdf",
@@ -10,25 +11,25 @@ const letters = {
 };
 ---
 
-<Layout>
-  <h1>Form Letters</h1>
-  <p>
-    These are the letters that we send to prisoners who wish to access our resources or sign up to
-    receive a pen pal. If you know someone inside who would like to get involved with the Prisoner
-    Correspondence Project, we encourage you to provide them with a copy and get in touch with us by
-    letter or email.
-  </p>
+<PageLayout title="Form Letters">
+  <Prose>
+    <p>
+      These are the letters that we send to prisoners who wish to access our resources or sign up to
+      receive a pen pal. If you know someone inside who would like to get involved with the Prisoner
+      Correspondence Project, we encourage you to provide them with a copy and get in touch with us
+      by letter or email.
+    </p>
 
-  <p>
-    Note that there is a separate introductory form letter for people imprisoned in Florida,
-    Missouri or Texas.
-  </p>
-
+    <p>
+      Note that there is a separate introductory form letter for people imprisoned in Florida,
+      Missouri or Texas.
+    </p>
+  </Prose>
   <div class="flex flex-col gap-2">
     {Object.entries(letters).map(([name, url]) => (
-      <ButtonLink href={url} target="_blank" color="slate">
+      <ButtonLink href={url} color="slate">
         {name}
       </ButtonLink>
     ))}
   </div>
-</Layout>
+</PageLayout>

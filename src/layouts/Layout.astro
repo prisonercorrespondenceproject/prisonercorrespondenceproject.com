@@ -2,6 +2,12 @@
 import "~/styles/global.css";
 import Footer from "~/components/Footer.astro";
 import Navbar from "~/components/Navbar.astro";
+
+type Props = {
+  title: string;
+};
+
+const { title } = Astro.props;
 ---
 
 <!doctype html>
@@ -15,11 +21,7 @@ import Navbar from "~/components/Navbar.astro";
 
     <!-- TODO: rss -->
 
-    <!-- TODO: configurable title in layout -->
-    <title>
-      Prisoner Correspondence Project – a solidarity project for gay, lesbian, transsexual,
-      transgender, gendervariant, two-spirit, intersex, bisexual and queer prisoners
-    </title>
+    <title>{title}</title>
   </head>
   <body class="flex min-h-screen flex-col overflow-x-hidden">
     <Navbar />

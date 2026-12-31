@@ -1,9 +1,10 @@
 ---
-import Layout from "~/layouts/Layout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
+import Prose from "~/components/Prose.astro";
 ---
 
-<Layout>
-  <div class="mt-4 text-lg">
+<PageLayout title="Posters">
+  <Prose>
     <p>These posters are designed by our wonderful team of graphic design volunteers!</p>
     <p>
       The Prisoner Correspondence Project is always looking for more penpals to write to our over
@@ -13,9 +14,9 @@ import Layout from "~/layouts/Layout.astro";
       Want to help spread the word? Print out these posters and wheatpaste them around town, or put
       one up at your favourite bookstore, community space, gay bar, bathroom stall, etc.
     </p>
-    <iframe
-      class="mt-6 h-220 w-full"
-      src="https://drive.google.com/embeddedfolderview?id=15SITAldRJuA167DEMHHdkS2q3Dl3XU2U#grid"
-    ></iframe>
-  </div>
-</Layout>
+  </Prose>
+  <iframe
+    class="h-220 w-full"
+    src="https://drive.google.com/embeddedfolderview?id=15SITAldRJuA167DEMHHdkS2q3Dl3XU2U#grid"
+  ></iframe>
+</PageLayout>

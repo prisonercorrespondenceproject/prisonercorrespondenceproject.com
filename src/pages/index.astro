@@ -10,7 +10,7 @@ import People from "~/icons/people.svg";
 import prisonBars from "~/images/prison-bars.jpg";
 ---
 
-<Layout>
+<Layout title="Prisoner Correspondence Project – a solidarity project for gay, lesbian, transsexual, transgender, gendervariant, two-spirit, intersex, bisexual and queer prisoners">
   <section class="relative full-bleed flex min-h-107.5 items-center justify-center text-white">
     <Picture
       src={prisonBars}
@@ -26,20 +26,20 @@ import prisonBars from "~/images/prison-bars.jpg";
     </p>
   </section>
 
-  <section class="full-bleed bg-sage pt-5 pb-12 text-center">
+  <section class="full-bleed bg-sage py-12 text-center">
     <Pencil class="mx-auto size-12.5 text-charcoal" aria-hidden="true" />
-    <h2>THE PENPAL PROGRAM</h2>
+    <h2 class="mt-2 mb-6 text-3xl">THE PENPAL PROGRAM</h2>
     <div class="mx-auto grid gap-8 md:grid-cols-2 lg:w-[70vw]">
-      <div>
-        <h3>Get a penpal today!</h3>
+      <div class="flex flex-col gap-4">
+        <h3 class="text-2xl">Get a penpal today!</h3>
         <p>
           We are always looking for non-incarcerated people to get involved as penpals. It only
           takes a few moments.
         </p>
         <ButtonLink href="/getting-a-penpal" color="charcoal">Sign up now</ButtonLink>
       </div>
-      <div>
-        <h3>Have questions?</h3>
+      <div class="flex flex-col gap-4">
+        <h3 class="text-2xl">Have questions?</h3>
         <p>
           We’ve put together a list of questions that come up most often when deciding to get a
           penpal, or beginning correspondence.
@@ -49,19 +49,19 @@ import prisonBars from "~/images/prison-bars.jpg";
     </div>
   </section>
 
-  <section class="mt-7.5 mb-14.5 grid gap-8 text-center md:grid-cols-3">
-    <div>
+  <section class="grid gap-8 py-12 text-center md:grid-cols-3">
+    <div class="flex flex-col gap-4">
       <Book class="mx-auto size-12.5 text-charcoal" aria-hidden="true" />
-      <h3>RESOURCE LIBRARY</h3>
+      <h3 class="text-2xl">RESOURCE LIBRARY</h3>
       <p>
         We operate a resource library of harm-reduction materials, prisoner writing, smut, that you
         can send inside to your penpal.
       </p>
       <ButtonLink href="/resource-library" color="brick">Browse library</ButtonLink>
     </div>
-    <div>
+    <div class="flex flex-col gap-4">
       <Mail class="mx-auto size-12.5 text-charcoal" aria-hidden="true" />
-      <h3>THE WORD IS OUT</h3>
+      <h3 class="text-2xl">THE WORD IS OUT</h3>
       <p>
         Our annual newsletter contains prison news, celebrity gossip, prisoner writing and art and
         much more.
@@ -70,9 +70,9 @@ import prisonBars from "~/images/prison-bars.jpg";
         Read the latest issue
       </ButtonLink>
     </div>
-    <div>
+    <div class="flex flex-col gap-4">
       <People class="mx-auto size-12.5 text-charcoal" aria-hidden="true" />
-      <h3>FUNDRAISING</h3>
+      <h3 class="text-2xl">FUNDRAISING</h3>
       <p>
         The price of mail keeps going up, so we rely on a network of grassroots supporters to enable
         our work.
@@ -81,8 +81,8 @@ import prisonBars from "~/images/prison-bars.jpg";
     </div>
   </section>
 
-  <section class="full-bleed bg-brick py-5 text-center text-white">
-    <h2>Volunteer Sessions</h2>
+  <section class="full-bleed flex flex-col gap-4 bg-brick py-12 text-center text-white">
+    <h2 class="text-3xl">Volunteer Sessions</h2>
     <p>
       Every week we get 100+ letters at our central office and need help reading, sorting, and
       responding to each one. We hold regular volunteer sessions:

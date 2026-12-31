@@ -1,24 +1,23 @@
 ---
-import Layout from "~/layouts/Layout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
 
 import Globe from "~/icons/globe.svg";
 import Mail from "~/icons/mail.svg";
 import MapPin from "~/icons/map-pin.svg";
 ---
 
-<Layout>
-  <h1 class="text-center">Contact Us</h1>
+<PageLayout title="Contact Us">
   <iframe
     title="Map showing QPIRG Concordia"
-    class="mb-5 h-40 w-full"
+    class="h-40 w-full"
     loading="lazy"
     src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBAM2o7PiQqwk15LC1XRH2e_KJ-jUa7KYk&zoom=14&maptype=roadmap&q=QPIRG%20Concordia"
   ></iframe>
 
-  <div class="mb-4 grid gap-8 text-center md:grid-cols-3">
+  <div class="grid gap-8 text-center md:grid-cols-3">
     <div>
       <Mail class="mx-auto size-12.5" aria-hidden="true" />
-      <h2>Mailing Address</h2>
+      <h2 class="mt-2 mb-3 text-3xl">Mailing Address</h2>
       <p>
         Prisoner Correspondence Project
         <br />
@@ -33,7 +32,7 @@ import MapPin from "~/icons/map-pin.svg";
     </div>
     <div>
       <MapPin class="mx-auto size-12.5" aria-hidden="true" />
-      <h2>Physical Address</h2>
+      <h2 class="mt-2 mb-3 text-3xl">Physical Address</h2>
       <p>
         Prisoner Correspondence Project
         <br />
@@ -48,7 +47,7 @@ import MapPin from "~/icons/map-pin.svg";
     </div>
     <div>
       <Globe class="mx-auto size-12.5" aria-hidden="true" />
-      <h2>Directions</h2>
+      <h2 class="mt-2 mb-3 text-3xl">Directions</h2>
       <p>
         We only work out of the space a few times a week, so if you are not coming for a regular
         volunteer day, please get in touch with us before coming. There is a wheelchair-accessible
@@ -57,10 +56,10 @@ import MapPin from "~/icons/map-pin.svg";
     </div>
   </div>
 
-  <div class="mb-7 text-center text-2xl wrap-anywhere">
+  <div class="text-center text-2xl wrap-anywhere">
     General Inquiries:{" "}
     <a href="mailto:info@prisonercorrespondenceproject.com" class="underline">
       info@prisonercorrespondenceproject.com
     </a>
   </div>
-</Layout>
+</PageLayout>

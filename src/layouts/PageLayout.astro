@@ -1,0 +1,16 @@
+---
+import Layout from "~/layouts/Layout.astro";
+
+type Props = {
+  title: string;
+};
+
+const { title } = Astro.props;
+---
+
+<Layout title={`${title} – Prisoner Correspondence Project`}>
+  <article class="flex flex-col gap-8 pt-6 pb-12">
+    <h1 class="text-center text-5xl">{title}</h1>
+    <slot />
+  </article>
+</Layout>

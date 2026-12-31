@@ -1,51 +1,53 @@
 ---
-import Layout from "~/layouts/Layout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
 import ButtonLink from "~/components/ButtonLink.astro";
+import Prose from "~/components/Prose.astro";
 ---
 
-<Layout>
-  <h1 class="text-center">Getting a Penpal</h1>
-  <h2 class="text-center">Letter Writing as Allies</h2>
-  <p class="text-justify">
-    Writing a letter is the basic first step of any kind of prison support. It’s how we connect:
-    over difference, over space, and over prison walls. Prisoners often identify the isolation as
-    the most debilitating part of a prison sentence, but a prison correspondence can often provide
-    much more than emotional support. When a prisoner receives mail at mail call, it indicates to
-    the guards and other prisoners that someone outside is paying attention and that whatever
-    happens will be noticed. It has a tangible impact on reducing violence and administrative
-    harassment. In developing a correspondence, you are able to help connect a prisoner with the
-    worlds outside and help link them to resources, education, and community support not reachable
-    in prison.
-  </p>
+<PageLayout title="Getting a Penpal">
+  <Prose>
+    <h2 class="text-center">Letter Writing as Allies</h2>
+    <p>
+      Writing a letter is the basic first step of any kind of prison support. It’s how we connect:
+      over difference, over space, and over prison walls. Prisoners often identify the isolation as
+      the most debilitating part of a prison sentence, but a prison correspondence can often provide
+      much more than emotional support. When a prisoner receives mail at mail call, it indicates to
+      the guards and other prisoners that someone outside is paying attention and that whatever
+      happens will be noticed. It has a tangible impact on reducing violence and administrative
+      harassment. In developing a correspondence, you are able to help connect a prisoner with the
+      worlds outside and help link them to resources, education, and community support not reachable
+      in prison.
+    </p>
+  </Prose>
+  <div class="grid gap-8 md:grid-cols-2">
+    <div class="flex flex-col gap-6">
+      <Prose>
+        <h2 class="text-center">Before You Begin</h2>
 
-  <div class="mb-7 grid gap-8 md:grid-cols-2">
-    <div>
-      <h2 class="text-center">Before You Begin</h2>
-
-      <p class="text-justify">
-        Before committing to becoming a penpal, there are a few issues to think about. We have put
-        together a set of Expectations and Guidelines that was written in dialogue with members of
-        the project on the inside, and is reviewed with them periodically. It outlines a few things
-        to keep in mind as you consider getting involved in our project, and we ask that you read it
-        over before you begin. If you still have questions after reading it, you can also check out
-        our <a href="/faqs">Frequently Asked Questions</a>.
-      </p>
-
+        <p>
+          Before committing to becoming a penpal, there are a few issues to think about. We have put
+          together a set of Expectations and Guidelines that was written in dialogue with members of
+          the project on the inside, and is reviewed with them periodically. It outlines a few
+          things to keep in mind as you consider getting involved in our project, and we ask that
+          you read it over before you begin. If you still have questions after reading it, you can
+          also check out our <a href="/faqs">Frequently Asked Questions</a>.
+        </p>
+      </Prose>
       <ButtonLink href="/expectations-and-guidelines/1" color="slate">Read Expectations and
         Guidelines</ButtonLink>
     </div>
 
-    <div>
+    <Prose>
       <h2 class="text-center">Questions for You</h2>
 
-      <p class="text-center">
+      <p class="text-center!">
         Next, send us a message at{" "}
         <a href="mailto:info@prisonercorrespondenceproject.com">
           info@prisonercorrespondenceproject.com
         </a>{" "}
         answering the following:
       </p>
-      <ol class="list-decimal pl-4 text-justify">
+      <ol>
         <li>Have you read and considered the Expectations and Guidelines?</li>
         <li>
           Would you like to be added to our email list, to receive more frequent updates about our
@@ -53,6 +55,6 @@ import ButtonLink from "~/components/ButtonLink.astro";
         </li>
         <li>How did you first find out about the Prisoner Correspondence Project?</li>
       </ol>
-    </div>
+    </Prose>
   </div>
-</Layout>
+</PageLayout>

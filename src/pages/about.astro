@@ -1,5 +1,7 @@
 ---
-import Layout from "~/layouts/Layout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
+import Link from "~/components/Link.astro";
+import Prose from "~/components/Prose.astro";
 
 const STATS = [
   { label: "Inside Members", start: 4400, end: 4897 },
@@ -66,11 +68,10 @@ const SISTER_PROJECTS = [
 ];
 ---
 
-<Layout>
-  <h1 class="text-center">About Us</h1>
-  <div class="mb-7 grid gap-8 md:grid-cols-[2fr_1fr]">
-    <div class="text-justify">
-      <div class="mb-6 flex gap-2">
+<PageLayout title="About Us">
+  <div class="grid gap-8 md:grid-cols-[2fr_1fr] lg:grid-cols-[var(--container-text)_1fr]">
+    <div class="flex flex-col gap-6">
+      <div class="flex gap-2">
         {STATS.map(({ label, start, end }) => (
           <div class="flex w-full flex-col items-center justify-center rounded bg-slate-100 p-2">
             <div class="text-2xl" data-start={start} data-end={end} />
@@ -78,42 +79,44 @@ const SISTER_PROJECTS = [
           </div>
         ))}
       </div>
-      <p>
-        The Prisoner Correspondence Project started in 2007 in Montreal by taking on a handful of
-        surplus letters from another organization and committing to finding them penpals. Since then
-        it has grown exponentially as word travels inside prisons. The project is run by an
-        all-volunteer group. An outside collective of about 6-10 people answers letters, sends
-        resources inside, and compiles the newsletter. An inside advisory committee of 4-8 people
-        helps choose newsletter themes, reviews new resources to be added, and offers general
-        feedback on the functioning of the project.
-      </p>
-      <p>
-        One question that we often field is why we focus on LGBT prisoners. On one hand, LGBT
-        prisoners face an intensification of many of the issues faced by all prisoners: exposure to
-        violence and sexual violence, mailroom surveillance and censorship, medical neglect, lack of
-        safer sex information or materials, and a profound isolation from friends, families, chosen
-        families, and other networks of support. For a deeper understanding of the issues faced,
-        check out Black and Pink’s excellent report{" "}
-        <a href="http://www.blackandpink.org/survey/">Coming Out of Concrete Closets</a>.
-      </p>
-      <p>
-        On the other hand, we view it as an opportunity to draw the wider LGBT community into prison
-        justice organizing. We believe we can build on gay liberation legacies to work in solidarity
-        with a larger prison justice movement. We are guided by a commitment to community support, a
-        deep and historic suspicion of policing and surveillance, the belief that personal
-        relationships are an integral part of consciousness building, and an unyielding dedication
-        to sexual and gender self-determination.
-      </p>
+      <Prose>
+        <p>
+          The Prisoner Correspondence Project started in 2007 in Montreal by taking on a handful of
+          surplus letters from another organization and committing to finding them penpals. Since
+          then it has grown exponentially as word travels inside prisons. The project is run by an
+          all-volunteer group. An outside collective of about 6-10 people answers letters, sends
+          resources inside, and compiles the newsletter. An inside advisory committee of 4-8 people
+          helps choose newsletter themes, reviews new resources to be added, and offers general
+          feedback on the functioning of the project.
+        </p>
+        <p>
+          One question that we often field is why we focus on LGBT prisoners. On one hand, LGBT
+          prisoners face an intensification of many of the issues faced by all prisoners: exposure
+          to violence and sexual violence, mailroom surveillance and censorship, medical neglect,
+          lack of safer sex information or materials, and a profound isolation from friends,
+          families, chosen families, and other networks of support. For a deeper understanding of
+          the issues faced, check out Black and Pink’s excellent report{" "}
+          <Link href="http://www.blackandpink.org/survey/">Coming Out of Concrete Closets</Link>.
+        </p>
+        <p>
+          On the other hand, we view it as an opportunity to draw the wider LGBT community into
+          prison justice organizing. We believe we can build on gay liberation legacies to work in
+          solidarity with a larger prison justice movement. We are guided by a commitment to
+          community support, a deep and historic suspicion of policing and surveillance, the belief
+          that personal relationships are an integral part of consciousness building, and an
+          unyielding dedication to sexual and gender self-determination.
+        </p>
+      </Prose>
     </div>
 
-    <div class="rounded bg-slate-100 p-4">
-      <h2>Sisters in the Struggle</h2>
+    <div class="flex flex-col gap-4 rounded bg-slate-100 p-4">
+      <h2 class="text-3xl">Sisters in the Struggle</h2>
       <ul class="space-y-4">
         {SISTER_PROJECTS.map(({ name, href, location, description }) => (
           <li>
-            <a href={href} class="text-lg font-bold">
+            <Link href={href} class="text-lg font-bold">
               {name}
-            </a>
+            </Link>
             <div class="mb-1 text-sm">{location && ` (${location})`}</div>
             <div>{description}</div>
           </li>
@@ -121,7 +124,7 @@ const SISTER_PROJECTS = [
       </ul>
     </div>
   </div>
-</Layout>
+</PageLayout>
 
 <script>
   const DURATION_MS = 2000;

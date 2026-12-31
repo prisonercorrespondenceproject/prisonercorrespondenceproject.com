@@ -1,14 +1,14 @@
 ---
 import { PENPALS_PAGE_IFRAME_URL, PENPALS_PAGE_PASSWORD } from "astro:env/server";
-import Layout from "~/layouts/Layout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
 import { encryptString } from "~/components/password";
+import Prose from "~/components/Prose.astro";
 
 const cyphertext = await encryptString(PENPALS_PAGE_IFRAME_URL, PENPALS_PAGE_PASSWORD);
 ---
 
-<Layout>
-  <h1>Find a Penpal</h1>
-  <div class="my-6">
+<PageLayout title="Find a Penpal">
+  <Prose>
     <p>
       After signing in below, you will see the self-descriptions of everybody who's currently
       waiting for a penpal. Whenever someone gets matched up, their profile gets taken down from
@@ -41,35 +41,34 @@ const cyphertext = await encryptString(PENPALS_PAGE_IFRAME_URL, PENPALS_PAGE_PAS
       Let us know who you want to correspond with and we'll send you the address. Get in touch if
       you have any questions!
     </p>
-
-    <form
-      id="signin"
-      class="inline-block rounded bg-slate-100 p-4 outline-1 outline-slate-300"
-      data-cyphertext={cyphertext}
-    >
-      <label for="penpals-pwd" class="block">
-        Password
-      </label>
-      <div class="flex items-stretch gap-2">
-        <input
-          id="penpals-pwd"
-          type="password"
-          spellcheck="false"
-          required=""
-          size="20"
-          class="rounded bg-white px-2 py-1 outline-1 focus:outline-2"
-        />
-        <input
-          type="submit"
-          name="Submit"
-          value="Enter"
-          class="cursor-pointer rounded bg-rose-200 p-2 outline-1 focus:outline-2"
-        />
-      </div>
-      <div id="pwd-error" class="text-red-950"></div>
-    </form>
-  </div>
-</Layout>
+  </Prose>
+  <form
+    id="signin"
+    class="mx-auto w-fit rounded bg-slate-100 p-4 outline-1 outline-slate-300"
+    data-cyphertext={cyphertext}
+  >
+    <label for="penpals-pwd" class="block">
+      Password
+    </label>
+    <div class="flex items-stretch gap-2">
+      <input
+        id="penpals-pwd"
+        type="password"
+        spellcheck="false"
+        required=""
+        size="20"
+        class="rounded bg-white px-2 py-1 outline-1 focus:outline-2"
+      />
+      <input
+        type="submit"
+        name="Submit"
+        value="Enter"
+        class="cursor-pointer rounded bg-rose-200 p-2 outline-1 focus:outline-2"
+      />
+    </div>
+    <div id="pwd-error" class="text-red-950"></div>
+  </form>
+</PageLayout>
 
 <script>
   import { deriveKey, fromBase64 } from "~/components/password";

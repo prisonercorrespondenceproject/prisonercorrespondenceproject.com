@@ -1,31 +1,25 @@
 ---
-import Layout from "~/layouts/Layout.astro";
+import PageLayout from "~/layouts/PageLayout.astro";
 import * as faqs from "~/components/faqs.md";
+import Prose from "~/components/Prose.astro";
 
 const compiled = await faqs.compiledContent();
 ---
 
-<Layout>
-  <h1>Frequently Asked Questions</h1>
-  <div id="faqs" class="my-6">
-    <Fragment set:html={compiled} />
+<PageLayout title="Frequently Asked Questions">
+  <div id="faqs">
+    <Prose>
+      <Fragment set:html={compiled} />
+    </Prose>
   </div>
-</Layout>
+</PageLayout>
 
 <style>
   @reference "~/styles/global.css";
 
   #faqs {
-    :global(h2) {
-      @apply mt-4 mb-2;
-    }
-
-    :global(details) {
-      @apply prose mt-4 max-w-none;
-    }
-
     :global(summary) {
-      @apply cursor-pointer rounded bg-slate-200 px-4 py-2 text-xl;
+      @apply mt-4 cursor-pointer rounded bg-slate-200 px-4 py-2 text-xl;
     }
   }
 </style>

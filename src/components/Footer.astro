@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import Link from "~/components/Link.astro";
 
 import pcpLogo from "~/images/pcplogo.png";
 ---
@@ -16,26 +17,26 @@ import pcpLogo from "~/images/pcplogo.png";
         </div>
         <div class="flex gap-1">
           <strong>Instagram</strong>
-          <a
+          <Link
             href="https://www.instagram.com/prisonercorrespondenceproject/"
             class="text-white underline"
           >
             @prisonercorrespondenceproject
-          </a>
+          </Link>
         </div>
         <div class="flex gap-1">
           <strong>Bluesky</strong>
-          <a
+          <Link
             href="https://bsky.app/profile/queerprisoners.bsky.social"
             class="text-white underline"
           >
             @queerprisoners.bsky.social
-          </a>
+          </Link>
         </div>
       </div>
     </div>
     <div class="text-center">
-      <h4 class="mb-2">Physical Address</h4>
+      <h4 class="mb-2 text-2xl">Physical Address</h4>
       <div>
         QPIRG Concordia
         <br />
@@ -47,7 +48,7 @@ import pcpLogo from "~/images/pcplogo.png";
       </div>
     </div>
     <div class="text-center">
-      <h4 class="mb-2">Mailing Address</h4>
+      <h4 class="mb-2 text-2xl">Mailing Address</h4>
       <div>
         Prisoner Correspondence Project
         <br />
