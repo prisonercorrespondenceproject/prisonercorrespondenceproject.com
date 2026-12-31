@@ -1,187 +1,145 @@
 ---
 import Layout from "~/layouts/Layout.astro";
+
+const STATS = [
+  { label: "Inside Members", start: 4400, end: 4897 },
+  { label: "Prisons with Members", start: 300, end: 386 },
+  { label: "Letters Received per Week", start: 60, end: 104 },
+  { label: "Envelopes Mailed in a Year", start: 8200, end: 8652 },
+];
+
+const SISTER_PROJECTS = [
+  {
+    name: "Bent Bars",
+    href: "http://www.bentbarsproject.org/",
+    location: "London, UK",
+    description: "LGBT penpal and support group",
+  },
+  {
+    name: "Black and Pink",
+    href: "http://www.blackandpink.org/",
+    location: "USA",
+    description: "LGBT penpal and support group",
+  },
+  {
+    name: "LGBT Books to Prisoners",
+    href: "http://lgbtbookstoprisoners.org/",
+    location: "Madison, USA",
+    description: "Books to prisoners project with an LGBT focus",
+  },
+  {
+    name: "No Pride in Prisons",
+    href: "http://noprideinprisons.org.nz/",
+    location: "Auckland, NZ",
+    description: "Solidarity project for queer and trans prisoners",
+  },
+  {
+    name: "PASAN",
+    href: "http://www.pasan.org/",
+    location: "Toronto, CAN",
+    description: "Prisoners with HIV/AIDS Support Action Network",
+  },
+  {
+    name: "Power Blossoms",
+    href: "https://www.powerblossoms.org/",
+    location: "Southern California, USA",
+    description:
+      "Abolitionist organization bringing together queer and trans people on both sides of prison walls in the fight against hierarchies and State oppression",
+  },
+  {
+    name: "Prison Legal News",
+    href: "https://www.prisonlegalnews.org/",
+    description: "A monthly publication of American legal cases relevant to jailhouse lawyers",
+  },
+  {
+    name: "TGIJP",
+    href: "http://www.tgijp.org/",
+    location: "San Francisco, USA",
+    description: "A group by and for (formerly) incarcerated trans women of colour",
+  },
+  {
+    name: "Tranzmission Prison Project",
+    href: "http://tranzmissionprisonproject.yolasite.com/",
+    location: "Asheville, USA",
+    description: "Support group for LGBTQQIA prisoners",
+  },
+];
 ---
 
 <Layout>
-  <div class="nv-page-title">
-    <h1 class="mt-6 text-5xl">About Us</h1>
-  </div>
-  <div class="mt-6">
-    <div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex">
-      <div
-        class="wp-block-column is-layout-flow wp-block-column-is-layout-flow"
-        style="flex-basis: 66.66%"
-      >
-        <div class="flex gap-2">
-          <div
-            class="flex w-full flex-col items-center justify-center rounded bg-slate-100 p-2"
-            data-start="4400"
-            data-end="4897"
-            data-duration="2.5"
-          >
-            <div class="kb-count-up-number text-2xl"></div>
-            <div class="text-center text-sm text-balance">Inside Members</div>
+  <h1 class="text-center">About Us</h1>
+  <div class="mb-7 grid gap-8 md:grid-cols-[2fr_1fr]">
+    <div class="text-justify">
+      <div class="mb-6 flex gap-2">
+        {STATS.map(({ label, start, end }) => (
+          <div class="flex w-full flex-col items-center justify-center rounded bg-slate-100 p-2">
+            <div class="text-2xl" data-start={start} data-end={end} />
+            <div class="text-center text-sm text-balance">{label}</div>
           </div>
-
-          <div
-            class="flex w-full flex-col items-center justify-center rounded bg-slate-100 p-2"
-            data-start="300"
-            data-end="386"
-            data-duration="2.5"
-          >
-            <div class="kb-count-up-number text-2xl"></div>
-            <div class="text-center text-sm text-balance">Prisons with Members</div>
-          </div>
-
-          <div
-            class="flex w-full flex-col items-center justify-center rounded bg-slate-100 p-2"
-            data-start="60"
-            data-end="104"
-            data-duration="2.5"
-          >
-            <div class="kb-count-up-number text-2xl"></div>
-            <div class="text-center text-sm text-balance">Letters Received per Week</div>
-          </div>
-
-          <div
-            class="flex w-full flex-col items-center justify-center rounded bg-slate-100 p-2"
-            data-start="8200"
-            data-end="8652"
-            data-duration="2.5"
-          >
-            <div class="kb-count-up-number text-2xl"></div>
-            <div class="text-center text-sm text-balance">Envelopes Mailed in a Year</div>
-          </div>
-
-          <script>
-            document.querySelectorAll<HTMLDivElement>("[data-start]").forEach((el) => {
-              const counter = el.querySelector(".kb-count-up-number") as HTMLDivElement;
-              const start = parseInt(el.dataset.start!);
-              const end = parseInt(el.dataset.end!);
-              const duration = parseInt(el.dataset.duration!) * 1000;
-              const startTime = performance.now();
-
-              const update = (t: number) => {
-                const progress = Math.min((t - startTime) / duration, 1);
-                const eased = 1 - Math.pow(1 - progress, 3);
-
-                counter.textContent = Math.round(start + (end - start) * eased).toLocaleString();
-
-                if (progress < 1) requestAnimationFrame(update);
-              };
-
-              requestAnimationFrame(update);
-            });
-          </script>
-        </div>
-
-        <div class="mt-6">
-          The Prisoner Correspondence Project started in 2007 in Montreal by taking on a handful of
-          surplus letters from another organization and committing to finding them penpals. Since
-          then it has grown exponentially as word travels inside prisons. The project is run by an
-          all-volunteer group. An outside collective of about 6-10 people answers letters, sends
-          resources inside, and compiles the newsletter. An inside advisory committee of 4-8 people
-          helps choose newsletter themes, reviews new resources to be added, and offers general
-          feedback on the functioning of the project.
-          <br />
-          <br />
-          One question that we often field is why we focus on LGBT prisoners. On one hand, LGBT
-          prisoners face an intensification of many of the issues faced by all prisoners: exposure
-          to violence and sexual violence, mailroom surveillance and censorship, medical neglect,
-          lack of safer sex information or materials, and a profound isolation from friends,
-          families, chosen families, and other networks of support. For a deeper understanding of
-          the issues faced, check out Black and Pink’s excellent report{" "}
-          <a href="http://www.blackandpink.org/survey/">Coming Out of Concrete Closets</a>
-          .<br />
-          <br />
-          On the other hand, we view it as an opportunity to draw the wider LGBT community into
-          prison justice organizing. We believe we can build on gay liberation legacies to work in
-          solidarity with a larger prison justice movement. We are guided by a commitment to
-          community support, a deep and historic suspicion of policing and surveillance, the belief
-          that personal relationships are an integral part of consciousness building, and an
-          unyielding dedication to sexual and gender self-determination.
-        </div>
+        ))}
       </div>
+      <p>
+        The Prisoner Correspondence Project started in 2007 in Montreal by taking on a handful of
+        surplus letters from another organization and committing to finding them penpals. Since then
+        it has grown exponentially as word travels inside prisons. The project is run by an
+        all-volunteer group. An outside collective of about 6-10 people answers letters, sends
+        resources inside, and compiles the newsletter. An inside advisory committee of 4-8 people
+        helps choose newsletter themes, reviews new resources to be added, and offers general
+        feedback on the functioning of the project.
+      </p>
+      <p>
+        One question that we often field is why we focus on LGBT prisoners. On one hand, LGBT
+        prisoners face an intensification of many of the issues faced by all prisoners: exposure to
+        violence and sexual violence, mailroom surveillance and censorship, medical neglect, lack of
+        safer sex information or materials, and a profound isolation from friends, families, chosen
+        families, and other networks of support. For a deeper understanding of the issues faced,
+        check out Black and Pink’s excellent report{" "}
+        <a href="http://www.blackandpink.org/survey/">Coming Out of Concrete Closets</a>.
+      </p>
+      <p>
+        On the other hand, we view it as an opportunity to draw the wider LGBT community into prison
+        justice organizing. We believe we can build on gay liberation legacies to work in solidarity
+        with a larger prison justice movement. We are guided by a commitment to community support, a
+        deep and historic suspicion of policing and surveillance, the belief that personal
+        relationships are an integral part of consciousness building, and an unyielding dedication
+        to sexual and gender self-determination.
+      </p>
+    </div>
 
-      <div class="rounded bg-slate-100 p-4" style="flex-basis: 33.33%">
-        <div class="wp-block-group">
-          <div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
-            <h2 class="wp-block-heading">Sisters in the Struggle</h2>
-
-            <p>
-              <strong>
-                <a href="http://www.bentbarsproject.org/">Bent Bars</a>
-              </strong>
-              (London, UK)
-              <br />
-              LGBT penpal and support group
-              <br />
-              <br />
-              <strong>
-                <a href="http://www.blackandpink.org/">Black and Pink</a>
-              </strong>
-              (USA)
-              <br />
-              LGBT penpal and support group
-              <br />
-              <br />
-              <strong>
-                <a href="http://lgbtbookstoprisoners.org/">LGBT Books to Prisoners</a>
-              </strong>
-              (Madison, USA)
-              <br />
-              Books to prisoners project with an LGBT focus
-              <br />
-              <br />
-              <strong>
-                <a href="http://noprideinprisons.org.nz/">No Pride in Prisons</a>
-              </strong>
-              (Auckland, NZ)
-              <br />
-              Solidarity project for queer and trans prisoners
-              <br />
-              <br />
-              <strong>
-                <a href="http://www.pasan.org/">PASAN</a>
-              </strong>
-              (Toronto, CAN)
-              <br />
-              Prisoners with HIV/AIDS Support Action Network <br />
-              <br />
-              <a href="https://www.powerblossoms.org/">
-                <strong>Power Blossoms</strong>
-              </a>
-              (Southern California, USA)
-              <br />
-              Abolitionist organization bringing together queer and trans people on both sides of
-              prison walls in the fight against hierarchies and State oppression
-              <br />
-              <br />
-              <strong>
-                <a href="https://www.prisonlegalnews.org/">Prison Legal News</a>
-              </strong>
-              <br />A monthly publication of American legal cases relevant to jailhouse lawyers
-              <br />
-              <br />
-              <strong>
-                <a href="http://www.tgijp.org/">TGIJP</a>
-              </strong>
-              (San Francisco, USA)
-              <br />A group by and for (formerly) incarcerated trans women of colour
-              <br />
-              <br />
-              <strong>
-                <a href="http://tranzmissionprisonproject.yolasite.com/">
-                  Tranzmission Prison Project
-                </a>
-              </strong>
-              (Asheville, USA)
-              <br />
-              Support group for LGBTQQIA prisoners
-            </p>
-          </div>
-        </div>
-      </div>
+    <div class="rounded bg-slate-100 p-4">
+      <h2>Sisters in the Struggle</h2>
+      <ul class="space-y-4">
+        {SISTER_PROJECTS.map(({ name, href, location, description }) => (
+          <li>
+            <a href={href} class="text-lg font-bold">
+              {name}
+            </a>
+            <div class="mb-1 text-sm">{location && ` (${location})`}</div>
+            <div>{description}</div>
+          </li>
+        ))}
+      </ul>
     </div>
   </div>
 </Layout>
+
+<script>
+  const DURATION_MS = 2000;
+
+  document.querySelectorAll<HTMLElement>("[data-start]").forEach((counter) => {
+    const start = parseInt(counter.dataset.start!);
+    const end = parseInt(counter.dataset.end!);
+    const startTime = performance.now();
+
+    const update = (t: number) => {
+      const progress = Math.min((t - startTime) / DURATION_MS, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+
+      counter.textContent = Math.round(start + (end - start) * eased).toLocaleString();
+
+      if (progress < 1) requestAnimationFrame(update);
+    };
+
+    requestAnimationFrame(update);
+  });
+</script>

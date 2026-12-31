@@ -1,6 +1,5 @@
 ---
 import "~/styles/global.css";
-import "~/styles/main.css";
 import Footer from "~/components/Footer.astro";
 import Navbar from "~/components/Navbar.astro";
 ---
@@ -22,19 +21,11 @@ import Navbar from "~/components/Navbar.astro";
       transgender, gendervariant, two-spirit, intersex, bisexual and queer prisoners
     </title>
   </head>
-  <body class="page">
-    <div class="wrapper">
-      <Navbar />
-      <main id="content" class="neve-main">
-        <div class="container">
-          <div class="row">
-            <div class="col">
-              <slot />
-            </div>
-          </div>
-        </div>
-      </main>
-      <Footer />
-    </div>
+  <body class="flex min-h-screen flex-col overflow-x-hidden">
+    <Navbar />
+    <main class="mx-auto w-full max-w-page flex-auto px-3.75">
+      <slot />
+    </main>
+    <Footer />
   </body>
 </html>

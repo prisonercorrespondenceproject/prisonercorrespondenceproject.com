@@ -2,17 +2,15 @@
 import { Image } from "astro:assets";
 
 import pcpLogo from "~/images/pcplogo.png";
-
-// note important! classes below to undo globals, and --container var for max-w
 ---
 
-<footer class="w-full bg-[rgb(76,76,76)] px-4 pt-12 pb-8">
-  <div class="mx-auto grid max-w-(--container) place-items-center gap-8 bg-[rgb(76,76,76)] text-white lg:grid-cols-3 lg:gap-0">
+<footer class="w-full bg-charcoal px-4 pt-12 pb-8 text-white">
+  <div class="mx-auto grid max-w-page place-items-center gap-8 lg:grid-cols-3 lg:gap-0">
     <div class="flex max-w-sm flex-col gap-3">
       <Image src={pcpLogo} alt="Prisoner Correspondence Project" />
       <div class="flex flex-col items-center lg:items-start">
         <div class="flex gap-1">
-          <a href="mailto:info@prisonercorrespondenceproject.com" class="text-white! underline!">
+          <a href="mailto:info@prisonercorrespondenceproject.com" class="text-white underline">
             info@prisonercorrespondenceproject.com
           </a>
         </div>
@@ -20,7 +18,7 @@ import pcpLogo from "~/images/pcplogo.png";
           <strong>Instagram</strong>
           <a
             href="https://www.instagram.com/prisonercorrespondenceproject/"
-            class="text-white! underline!"
+            class="text-white underline"
           >
             @prisonercorrespondenceproject
           </a>
@@ -29,7 +27,7 @@ import pcpLogo from "~/images/pcplogo.png";
           <strong>Bluesky</strong>
           <a
             href="https://bsky.app/profile/queerprisoners.bsky.social"
-            class="text-white! underline!"
+            class="text-white underline"
           >
             @queerprisoners.bsky.social
           </a>
@@ -37,7 +35,7 @@ import pcpLogo from "~/images/pcplogo.png";
       </div>
     </div>
     <div class="text-center">
-      <h4 class="mb-2!">Physical Address</h4>
+      <h4 class="mb-2">Physical Address</h4>
       <div>
         QPIRG Concordia
         <br />
@@ -49,7 +47,7 @@ import pcpLogo from "~/images/pcplogo.png";
       </div>
     </div>
     <div class="text-center">
-      <h4 class="mb-2!">Mailing Address</h4>
+      <h4 class="mb-2">Mailing Address</h4>
       <div>
         Prisoner Correspondence Project
         <br />

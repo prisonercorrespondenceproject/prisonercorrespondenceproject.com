@@ -1,0 +1,22 @@
+---
+import Layout from "~/layouts/Layout.astro";
+import ButtonLink from "~/components/ButtonLink.astro";
+
+type Props = {
+  next: { href: string; label: string };
+};
+
+const { next } = Astro.props;
+---
+
+<Layout>
+  <h1 class="text-center">Expectations and Guidelines</h1>
+  <div class="text-justify">
+    <slot />
+  </div>
+  <div class="mt-4 mb-6">
+    <ButtonLink href={next.href} color="slate">
+      {next.label}
+    </ButtonLink>
+  </div>
+</Layout>

@@ -1,0 +1,33 @@
+---
+import Link from "~/components/Link.astro";
+
+const COLORS = {
+  charcoal: "bg-charcoal hover:bg-brick",
+  brick: "bg-brick hover:bg-charcoal",
+  seafoam: "bg-seafoam hover:bg-charcoal",
+  mauve: "bg-mauve hover:bg-charcoal",
+  slate: "bg-slate-800 hover:bg-slate-700",
+};
+
+type Props = {
+  href: string;
+  color: keyof typeof COLORS;
+  target?: "_blank";
+  class?: string;
+};
+
+const { href, color, target, class: cls } = Astro.props;
+---
+
+<Link
+  href={href}
+  target={target}
+  rel={target && "noreferrer noopener"}
+  class:list={[
+    "mx-auto block w-fit rounded-[5px] px-3 py-1.75 text-center font-sans text-lg/[1.6] text-white transition duration-300",
+    COLORS[color],
+    cls,
+  ]}
+>
+  <slot />
+</Link>

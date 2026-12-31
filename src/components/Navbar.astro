@@ -2,158 +2,79 @@
 import { Image } from "astro:assets";
 import Link from "~/components/Link.astro";
 
+import ChevronDown from "~/icons/chevron-down.svg";
 import pcpLogo from "~/images/pcplogo.png";
+
+const LINKS = [
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+  { label: "Getting a Penpal", href: "/getting-a-penpal" },
+  {
+    label: "Resources",
+    children: [
+      { label: "Resource Library", href: "/resource-library" },
+      { label: "The Word Is Out", href: "/newsletters" },
+      { label: "Form Letters", href: "/form-letters" },
+      {
+        label: "Advocacy Resources For Outside Pen Pals",
+        href: "/advocacy-resources-for-outside-pen-pals",
+      },
+      { label: "Writer’s Block", href: "/writers-block" },
+      { label: "Posters/Outreach", href: "/posters" },
+    ],
+  },
+  { label: "FAQs", href: "/faqs" },
+  { label: "Contact Us", href: "/contact-us" },
+  { label: "Donate", href: "/donate" },
+];
 
 // TODO: collapse menu on small screens
 ---
 
-<header class="header">
-  <div class="hfg_header site-header">
-    <nav
-      class="header--row header-main layout-full-contained nv-navbar header--row"
-      data-row-id="main"
-    >
-      <div class="header--row-inner header-main-inner">
-        <div class="container">
-          <div class="row row--wrapper" data-section="hfg_header_layout_main">
-            <div class="hfg-slot left">
-              <div class="builder-item desktop-left">
-                <div
-                  class="item--inner builder-item--logo"
-                  data-section="title_tagline"
-                  data-item-id="logo"
+<header class="bg-charcoal text-white">
+  <div class="mx-auto flex max-w-page items-center justify-between gap-7.5 px-3.75">
+    <Link href="/" class="shrink-0 py-3.5 lg:py-4.5">
+      <Image
+        src={pcpLogo}
+        priority
+        alt="Prisoner Correspondence Project"
+        class="max-w-30 lg:max-w-62.5"
+      />
+    </Link>
+    <nav aria-label="Primary" class="font-heading text-[30px]/[25px]">
+      <ul class="flex flex-wrap gap-x-5">
+        {LINKS.map(({ label, href, children }) => (
+          <li class="group relative px-1">
+            {children ? (
+              <>
+                <button
+                  type="button"
+                  class="flex cursor-pointer items-center gap-1.25 group-[:hover]:text-sage"
                 >
-                  <div class="site-logo">
-                    <Link
-                      class="brand"
-                      href="/"
-                      aria-label="Prisoner Correspondence Project a solidarity project for gay, lesbian, transsexual, transgender, gendervariant, two-spirit, intersex, bisexual and queer prisoners"
-                      rel="home"
-                    >
-                      <Image src={pcpLogo} priority alt="Prisoner Correspondence Project" />
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="hfg-slot right">
-              <div class="builder-item has-nav">
-                <div
-                  class="item--inner builder-item--primary-menu has_menu"
-                  data-section="header_menu_primary"
-                  data-item-id="primary-menu"
-                >
-                  <div class="nv-nav-wrap">
-                    <div role="navigation" class="nav-menu-primary" aria-label="Primary Menu">
-                      <ul
-                        id="nv-primary-navigation-main"
-                        class="primary-menu-ul nav-ul menu-desktop"
+                  {label}
+                  <ChevronDown class="size-[0.45rem]" aria-hidden="true" />
+                </button>
+                <ul class="invisible absolute top-full right-0 z-10 bg-charcoal opacity-0 shadow-[0_8px_24px_rgb(149_157_165/0.2)] group-focus-within:visible group-focus-within:opacity-100 group-[:hover]:visible group-[:hover]:opacity-100">
+                  {children.map((child) => (
+                    <li>
+                      <Link
+                        href={child.href}
+                        class="block px-5 py-2.5 whitespace-nowrap text-white hover:text-sage"
                       >
-                        <li class="menu-item">
-                          <div class="wrap">
-                            <Link href="/">Home</Link>
-                          </div>
-                        </li>
-                        <li class="menu-item">
-                          <div class="wrap">
-                            <Link href="/about">About Us</Link>
-                          </div>
-                        </li>
-                        <li class="menu-item">
-                          <div class="wrap">
-                            <Link href="/getting-a-penpal">
-                              Getting a Penpal
-                            </Link>
-                          </div>
-                        </li>
-                        <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children">
-                          <div class="wrap">
-                            <Link>
-                              <span class="dd-title">Resources</span>
-                            </Link>
-                            <div
-                              role="button"
-                              aria-pressed="false"
-                              aria-label="Open Submenu"
-                              tabindex="0"
-                              class="caret-wrap caret 4"
-                              style="margin-left: 5px"
-                            >
-                              <span class="caret">
-                                <svg
-                                  fill="currentColor"
-                                  aria-label="Dropdown"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  viewBox="0 0 448 512"
-                                >
-                                  <path d="M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z"></path>
-                                </svg>
-                              </span>
-                            </div>
-                          </div>
-                          <ul class="sub-menu">
-                            <li class="menu-item">
-                              <div class="wrap">
-                                <Link href="/resource-library">
-                                  Resource Library
-                                </Link>
-                              </div>
-                            </li>
-                            <li class="menu-item">
-                              <div class="wrap">
-                                <Link href="/newsletters">The Word Is Out</Link>
-                              </div>
-                            </li>
-                            <li class="menu-item">
-                              <div class="wrap">
-                                <Link href="/form-letters">Form Letters</Link>
-                              </div>
-                            </li>
-                            <li class="menu-item">
-                              <div class="wrap">
-                                <Link href="/advocacy-resources-for-outside-pen-pals">
-                                  Advocacy Resources For Outside Pen Pals
-                                </Link>
-                              </div>
-                            </li>
-                            <li class="menu-item">
-                              <div class="wrap">
-                                <Link href="/writers-block">
-                                  Writer’s Block
-                                </Link>
-                              </div>
-                            </li>
-                            <li class="menu-item">
-                              <div class="wrap">
-                                <Link href="/posters">Posters/Outreach</Link>
-                              </div>
-                            </li>
-                          </ul>
-                        </li>
-                        <li class="menu-item">
-                          <div class="wrap">
-                            <Link href="/faqs">FAQs</Link>
-                          </div>
-                        </li>
-                        <li class="menu-item">
-                          <div class="wrap">
-                            <Link href="/contact-us">Contact Us</Link>
-                          </div>
-                        </li>
-                        <li class="menu-item">
-                          <div class="wrap">
-                            <Link href="/donate">Donate</Link>
-                          </div>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+                        {child.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <Link href={href} class="block text-white hover:text-sage">
+                {label}
+              </Link>
+            )}
+          </li>
+        ))}
+      </ul>
     </nav>
   </div>
 </header>
