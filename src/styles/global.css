@@ -51,7 +51,7 @@
 
     &:hover,
     &:focus {
-      @apply text-sage opacity-90;
+      @apply text-sage;
     }
   }
 }
