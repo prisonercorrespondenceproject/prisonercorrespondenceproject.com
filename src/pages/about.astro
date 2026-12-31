@@ -4,10 +4,10 @@ import Link from "~/components/Link.astro";
 import Prose from "~/components/Prose.astro";
 
 const STATS = [
-  { label: "Inside Members", start: 4400, end: 4897 },
-  { label: "Prisons with Members", start: 300, end: 386 },
-  { label: "Letters Received per Week", start: 60, end: 104 },
-  { label: "Envelopes Mailed in a Year", start: 8200, end: 8652 },
+  { label: "Inside Members", count: 4897 },
+  { label: "Prisons with Members", count: 386 },
+  { label: "Letters Received per Week", count: 104 },
+  { label: "Envelopes Mailed in a Year", count: 8652 },
 ];
 
 const SISTER_PROJECTS = [
@@ -72,9 +72,11 @@ const SISTER_PROJECTS = [
   <div class="grid gap-8 md:grid-cols-[2fr_1fr] lg:grid-cols-[var(--container-text)_1fr]">
     <div class="flex flex-col gap-6">
       <div class="flex gap-2">
-        {STATS.map(({ label, start, end }) => (
+        {STATS.map(({ label, count }) => (
           <div class="flex w-full flex-col items-center justify-center rounded bg-slate-100 p-2">
-            <div class="text-2xl" data-start={start} data-end={end} />
+            <div class="text-2xl" data-count={count}>
+              {count.toLocaleString("en")}
+            </div>
             <div class="text-center text-sm text-balance">{label}</div>
           </div>
         ))}
@@ -128,21 +130,23 @@ const SISTER_PROJECTS = [
 
 <script>
   const DURATION_MS = 2000;
+  const START_FRACTION = 0.8;
 
-  document.querySelectorAll<HTMLElement>("[data-start]").forEach((counter) => {
-    const start = parseInt(counter.dataset.start!);
-    const end = parseInt(counter.dataset.end!);
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const counters = reducedMotion ? [] : document.querySelectorAll<HTMLElement>("[data-count]");
+
+  for (const counter of counters) {
+    const end = parseInt(counter.dataset.count!);
+    const start = end * START_FRACTION;
     const startTime = performance.now();
 
     const update = (t: number) => {
-      const progress = Math.min((t - startTime) / DURATION_MS, 1);
+      const progress = Math.min(Math.max((t - startTime) / DURATION_MS, 0), 1);
       const eased = 1 - Math.pow(1 - progress, 3);
-
-      counter.textContent = Math.round(start + (end - start) * eased).toLocaleString();
-
+      counter.textContent = Math.round(start + (end - start) * eased).toLocaleString("en");
       if (progress < 1) requestAnimationFrame(update);
     };
 
     requestAnimationFrame(update);
-  });
+  }
 </script>
