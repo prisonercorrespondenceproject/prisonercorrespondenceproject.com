@@ -3,6 +3,8 @@ import { Image } from "astro:assets";
 import Link from "~/components/Link.astro";
 
 import ChevronDown from "~/icons/chevron-down.svg";
+import Close from "~/icons/close.svg";
+import Menu from "~/icons/menu.svg";
 import pcpLogo from "~/images/pcplogo.png";
 
 const LINKS = [
@@ -27,39 +29,53 @@ const LINKS = [
   { label: "Contact Us", href: "/contact-us" },
   { label: "Donate", href: "/donate" },
 ];
-
-// TODO: collapse menu on small screens
 ---
 
 <header class="bg-charcoal text-white">
-  <div class="mx-auto flex max-w-page items-center justify-between gap-7.5 px-3.75">
+  <div class="mx-auto flex max-w-page flex-wrap items-center justify-between px-3.75 lg:flex-nowrap lg:gap-7.5">
     <Link href="/" class="shrink-0 py-3.5 lg:py-4.5">
       <Image
         src={pcpLogo}
         priority
         alt="Prisoner Correspondence Project"
-        class="max-w-30 lg:max-w-62.5"
+        class="max-w-45 lg:max-w-62.5"
       />
     </Link>
-    <nav aria-label="Primary" class="font-heading text-[30px]/[25px]">
-      <ul class="flex flex-wrap gap-x-5">
+    <button
+      id="menu-toggle"
+      type="button"
+      aria-label="Menu"
+      aria-expanded="false"
+      aria-controls="menu"
+      class="group peer -mr-2 cursor-pointer p-2 hover:text-sage lg:hidden noscript:hidden"
+    >
+      <Menu class="size-8 group-aria-expanded:hidden" aria-hidden="true" />
+      <Close class="hidden size-8 group-aria-expanded:block" aria-hidden="true" />
+    </button>
+    <nav
+      id="menu"
+      aria-label="Primary"
+      class="hidden w-full border-t border-white/20 py-2 font-heading text-[30px]/[25px] peer-aria-expanded:block lg:block lg:w-auto lg:border-0 lg:py-0 noscript:block"
+    >
+      <ul class="lg:flex lg:flex-wrap lg:gap-x-5">
         {LINKS.map(({ label, href, children }) => (
-          <li class="group relative px-1">
+          <li class="group relative lg:px-1">
             {children ? (
               <>
+                <div class="py-2.5 lg:hidden">{label}</div>
                 <button
                   type="button"
-                  class="flex cursor-pointer items-center gap-1.25 group-[:hover]:text-sage"
+                  class="hidden cursor-pointer items-center gap-1.25 group-[:hover]:text-sage lg:flex"
                 >
                   {label}
                   <ChevronDown class="size-[0.45rem]" aria-hidden="true" />
                 </button>
-                <ul class="invisible absolute top-full right-0 z-10 bg-charcoal opacity-0 shadow-[0_8px_24px_rgb(149_157_165/0.2)] group-focus-within:visible group-focus-within:opacity-100 group-[:hover]:visible group-[:hover]:opacity-100">
+                <ul class="pl-5 lg:invisible lg:absolute lg:top-full lg:right-0 lg:z-10 lg:bg-charcoal lg:pl-0 lg:opacity-0 lg:shadow-[0_8px_24px_rgb(0_0_0/0.5)] lg:group-focus-within:visible lg:group-focus-within:opacity-100 lg:group-[:hover]:visible lg:group-[:hover]:opacity-100">
                   {children.map((child) => (
                     <li>
                       <Link
                         href={child.href}
-                        class="block px-5 py-2.5 whitespace-nowrap text-white hover:text-sage"
+                        class="block py-2.5 text-white hover:text-sage lg:px-5 lg:whitespace-nowrap"
                       >
                         {child.label}
                       </Link>
@@ -68,7 +84,7 @@ const LINKS = [
                 </ul>
               </>
             ) : (
-              <Link href={href} class="block text-white hover:text-sage">
+              <Link href={href} class="block py-2.5 text-white hover:text-sage lg:py-0">
                 {label}
               </Link>
             )}
@@ -78,3 +94,12 @@ const LINKS = [
     </nav>
   </div>
 </header>
+
+<script>
+  const toggle = document.querySelector("#menu-toggle");
+
+  toggle?.addEventListener("click", () => {
+    const isOpen = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+  });
+</script>
