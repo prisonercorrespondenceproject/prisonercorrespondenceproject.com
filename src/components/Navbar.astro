@@ -85,8 +85,10 @@ const LINKS = [
                     <li>
                       <Link
                         href={child.href}
-                        // pl-9 = pl-4 (same padding as parent) + pl-5 indent
-                        class="block py-2.5 pr-4 pl-9 text-white hover:bg-white/10 nav:px-5 nav:whitespace-nowrap"
+                        class:list={[
+                          // pl-9 = pl-4 (same padding as parent) + pl-5 indent
+                          "block py-2.5 pr-4 pl-9 text-white hover:bg-white/10 nav:px-5 nav:whitespace-nowrap",
+                        ]}
                       >
                         {child.label}
                       </Link>
