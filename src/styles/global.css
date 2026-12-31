@@ -30,6 +30,9 @@
   --color-seafoam: #94b7b7;
   --color-brick: #be574b;
 
+  /* width at which the whole navbar fits on one line */
+  --breakpoint-nav: 57.5rem;
+
   --container-page: 1170px;
   --container-text: 700px;
 }

@@ -8,7 +8,6 @@ import Menu from "~/icons/menu.svg";
 import pcpLogo from "~/images/pcplogo.png";
 
 const LINKS = [
-  { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Getting a Penpal", href: "/getting-a-penpal" },
   {
@@ -32,13 +31,13 @@ const LINKS = [
 ---
 
 <header class="bg-charcoal text-white">
-  <div class="mx-auto flex max-w-page flex-wrap items-center justify-between lg:flex-nowrap lg:items-stretch">
-    <Link href="/" class="shrink-0 py-3.5 pl-4 lg:py-4.5">
+  <div class="mx-auto flex max-w-page flex-wrap items-center justify-between nav:flex-nowrap nav:items-stretch">
+    <Link href="/" class="shrink-0 py-3.5 pl-4 nav:py-4.5">
       <Image
         src={pcpLogo}
         priority
         alt="Prisoner Correspondence Project"
-        class="max-w-45 lg:max-w-62.5"
+        class="max-w-45 nav:max-w-62.5"
       />
     </Link>
     <button
@@ -47,7 +46,7 @@ const LINKS = [
       aria-label="Menu"
       aria-expanded="false"
       aria-controls="menu"
-      class="group peer cursor-pointer px-4 py-2 hover:text-sage lg:hidden noscript:hidden"
+      class="group peer cursor-pointer px-4 py-2 hover:text-sage nav:hidden noscript:hidden"
     >
       <Menu class="size-8 group-aria-expanded:hidden" aria-hidden="true" />
       <Close class="hidden size-8 group-aria-expanded:block" aria-hidden="true" />
@@ -59,27 +58,27 @@ const LINKS = [
         "hidden w-full py-2 peer-aria-expanded:block noscript:block",
         "border-t border-white/20",
         "font-heading text-[30px]/[25px]",
-        "lg:flex lg:w-auto lg:border-0 lg:py-0",
+        "nav:flex nav:w-auto nav:border-0 nav:py-0",
       ]}
     >
-      <ul class="lg:flex">
+      <ul class="nav:flex">
         {LINKS.map(({ label, href, children }) => (
-          <li class="group relative lg:flex">
+          <li class="group relative nav:flex">
             {children ? (
               <>
-                <div class="px-4 py-2.5 lg:hidden">{label}</div>
+                <div class="px-4 py-2.5 nav:hidden">{label}</div>
                 <button
                   type="button"
-                  class="hidden cursor-pointer items-center gap-1.25 px-4 group-[:hover]:bg-white/10 lg:flex"
+                  class="hidden cursor-pointer items-center gap-1.25 px-4 group-[:hover]:bg-white/10 nav:flex"
                 >
                   {label}
                   <ChevronDown class="size-[0.45rem]" aria-hidden="true" />
                 </button>
                 <ul
                   class:list={[
-                    "lg:absolute lg:top-full lg:right-0 lg:z-10",
-                    "lg:bg-charcoal lg:shadow-[0_8px_24px_rgb(0_0_0/0.5)]",
-                    "lg:invisible lg:group-focus-within:visible lg:group-[:hover]:visible",
+                    "nav:absolute nav:top-full nav:right-0 nav:z-10",
+                    "nav:bg-charcoal nav:shadow-[0_8px_24px_rgb(0_0_0/0.5)]",
+                    "nav:invisible nav:group-focus-within:visible nav:group-[:hover]:visible",
                   ]}
                 >
                   {children.map((child) => (
@@ -87,7 +86,7 @@ const LINKS = [
                       <Link
                         href={child.href}
                         // pl-9 = pl-4 (same padding as parent) + pl-5 indent
-                        class="block py-2.5 pr-4 pl-9 text-white hover:bg-white/10 lg:px-5 lg:whitespace-nowrap"
+                        class="block py-2.5 pr-4 pl-9 text-white hover:bg-white/10 nav:px-5 nav:whitespace-nowrap"
                       >
                         {child.label}
                       </Link>
@@ -98,7 +97,7 @@ const LINKS = [
             ) : (
               <Link
                 href={href}
-                class="block px-4 py-2.5 text-white hover:bg-white/10 lg:flex lg:items-center"
+                class="block px-4 py-2.5 text-white hover:bg-white/10 nav:flex nav:items-center"
               >
                 {label}
               </Link>
